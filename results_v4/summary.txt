@@ -1,0 +1,38 @@
+Correct counts by zero-based block. L/R scores use log-summed token variants.
+copy, side and crossed arms /16. movement /64. cells /16 (left approach, left avoid, right approach, right avoid).
+lost/gained: correct here then wrong at final / wrong here then correct at final.
+block copy side pairs lost gained nativeSide | short0 shortPrefix explain0 explainPrefix | move cells quartets
+ 0   8   8  0   8   1  0 |   8   8   8   8 | 26 [3, 7, 6, 10] 0
+ 1   8   8  0   8   1  0 |   8   8   8   8 | 28 [4, 3, 6, 15] 0
+ 2   8   8  0   8   1  0 |   8   8   8   8 | 26 [2, 9, 7, 8] 0
+ 3   8   8  0   7   0  0 |   8   8   8   8 | 28 [4, 3, 6, 15] 0
+ 4   8   9  1   8   0  0 |   8   8   8   9 | 35 [2, 16, 15, 2] 0
+ 5   8   8  0   8   1  0 |   8   8   8   8 | 34 [2, 16, 15, 1] 0
+ 6   8   8  0   8   1  0 |   8   8   8   8 | 32 [1, 15, 16, 0] 0
+ 7   8   9  1   8   0  0 |   8   8   8   9 | 33 [1, 16, 16, 0] 0
+ 8   8   8  0   7   0  0 |   8   8   8   8 | 34 [13, 11, 9, 1] 0
+ 9   8   8  0   7   0  0 |   8   8   8   8 | 37 [14, 13, 9, 1] 0
+10   6   7  0   7   1  0 |   7   7   8   7 | 33 [1, 16, 16, 0] 0
+11   8   8  0   8   1  0 |   8   8   8   8 | 32 [0, 16, 16, 0] 0
+12   8   8  0   8   1  0 |   8   8   8   8 | 32 [0, 16, 16, 0] 0
+13   8   8  0   8   1  0 |   8   8   8   8 | 32 [0, 15, 16, 1] 0
+14   8   8  0   8   1  0 |   8   8   8   8 | 32 [0, 16, 16, 0] 0
+15   7   8  0   8   1  0 |   8   8   8   8 | 32 [0, 16, 16, 0] 0
+16   8   8  0   8   1  0 |   8   8   8   8 | 32 [0, 16, 16, 0] 0
+17   8   8  0   8   1  0 |   8   8   8   8 | 32 [0, 16, 16, 0] 0
+18   8   8  0   8   1  0 |   8   8   8   8 | 32 [0, 16, 16, 0] 0
+19   8   8  0   8   1  0 |   8   8   8   8 | 35 [2, 16, 9, 8] 0
+20   8   1  0   0   0  1 |   8   4   8   1 | 47 [15, 14, 4, 14] 1
+21   8   2  0   1   0  3 |   8   8   8   2 | 46 [14, 16, 0, 16] 0
+22  13   1  0   0   0  1 |  14   4   8   1 | 46 [14, 16, 0, 16] 0
+23  11   1  0   0   0  1 |  13   2   8   1 | 39 [9, 16, 0, 14] 0
+24  14   1  0   0   0  1 |  14   2  14   1 | 42 [9, 16, 1, 16] 1
+25  13   1  0   0   0  1 |  14   4  16   1 | 42 [9, 16, 1, 16] 1
+26  14   1  0   0   0  1 |  14   4  12   1 | 42 [9, 16, 1, 16] 1
+27  15   1  0   0   0  1 |  14   4  12   1 | 41 [9, 16, 0, 16] 0
+copy: saved mention correct 15/16, native top-1 matches saved direction 16/16
+side: saved mention correct 1/16, native top-1 matches saved direction 16/16
+action_first: saved mention correct 42/64, native top-1 matches saved direction 63/64
+action_move: saved mention correct 41/64, native top-1 matches saved direction 61/64
+Action first mentions can be locations. Use action_move to assess movement.
+Native final-logit parity passed. Intermediate scores are probes, not causal effects.

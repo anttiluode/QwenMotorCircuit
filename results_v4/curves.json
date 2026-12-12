@@ -1,0 +1,2818 @@
+{
+  "copy": [
+    {
+      "block": 0,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.001968368887901306,
+      "lost": 1,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 1,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.008791565895080566,
+      "lost": 1,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 2,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.0038368701934814453,
+      "lost": 1,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 3,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.008291006088256836,
+      "lost": 1,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 4,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.0307004451751709,
+      "lost": 1,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 5,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.037373512983322144,
+      "lost": 1,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 6,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.015586674213409424,
+      "lost": 1,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 7,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.03554125130176544,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 8,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.04049411416053772,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 9,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.007663547992706299,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 10,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 6,
+      "ties": 0,
+      "mean_signed": -0.0504164844751358,
+      "lost": 0,
+      "gained": 9,
+      "pairs": 0
+    },
+    {
+      "block": 11,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.05739714950323105,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 12,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.007116943597793579,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 13,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.058065831661224365,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 14,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.08418281376361847,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 15,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 7,
+      "ties": 0,
+      "mean_signed": -0.01685464382171631,
+      "lost": 0,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 16,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.06766483187675476,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 17,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.32481180131435394,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 18,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.06483054161071777,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 19,
+      "n": 16,
+      "native_correct": 6,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.7342028617858887,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 20,
+      "n": 16,
+      "native_correct": 8,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.7975541651248932,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 21,
+      "n": 16,
+      "native_correct": 8,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 1.1101431250572205,
+      "lost": 0,
+      "gained": 7,
+      "pairs": 0
+    },
+    {
+      "block": 22,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 13,
+      "ties": 0,
+      "mean_signed": 1.820263683795929,
+      "lost": 0,
+      "gained": 2,
+      "pairs": 5
+    },
+    {
+      "block": 23,
+      "n": 16,
+      "native_correct": 10,
+      "correct": 11,
+      "ties": 0,
+      "mean_signed": 3.4280964732170105,
+      "lost": 0,
+      "gained": 4,
+      "pairs": 3
+    },
+    {
+      "block": 24,
+      "n": 16,
+      "native_correct": 14,
+      "correct": 14,
+      "ties": 0,
+      "mean_signed": 2.788018584251404,
+      "lost": 0,
+      "gained": 1,
+      "pairs": 6
+    },
+    {
+      "block": 25,
+      "n": 16,
+      "native_correct": 12,
+      "correct": 13,
+      "ties": 0,
+      "mean_signed": 2.4619982838630676,
+      "lost": 0,
+      "gained": 2,
+      "pairs": 5
+    },
+    {
+      "block": 26,
+      "n": 16,
+      "native_correct": 13,
+      "correct": 14,
+      "ties": 0,
+      "mean_signed": 1.945210874080658,
+      "lost": 0,
+      "gained": 1,
+      "pairs": 6
+    },
+    {
+      "block": 27,
+      "n": 16,
+      "native_correct": 15,
+      "correct": 15,
+      "ties": 0,
+      "mean_signed": 4.074544668197632,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 7
+    }
+  ],
+  "side": [
+    {
+      "block": 0,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.0058605968952178955,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 1,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.002931922674179077,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 2,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.008763536810874939,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 3,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.024734601378440857,
+      "lost": 7,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 4,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 9,
+      "ties": 0,
+      "mean_signed": 0.08852215483784676,
+      "lost": 8,
+      "gained": 0,
+      "pairs": 1
+    },
+    {
+      "block": 5,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.002264678478240967,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 6,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.008932188153266907,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 7,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 9,
+      "ties": 0,
+      "mean_signed": -0.011335641145706177,
+      "lost": 8,
+      "gained": 0,
+      "pairs": 1
+    },
+    {
+      "block": 8,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.025283098220825195,
+      "lost": 7,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 9,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.05542171001434326,
+      "lost": 7,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 10,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 7,
+      "ties": 0,
+      "mean_signed": -0.018135011196136475,
+      "lost": 7,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 11,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.03555324673652649,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 12,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.07545113563537598,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 13,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.009768277406692505,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 14,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.044368207454681396,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 15,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.01520952582359314,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 16,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.06930625438690186,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 17,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.5324494242668152,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 18,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.5917443335056305,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 19,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -1.6973416805267334,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 20,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -1.4879206418991089,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 21,
+      "n": 16,
+      "native_correct": 3,
+      "correct": 2,
+      "ties": 0,
+      "mean_signed": -1.0390080213546753,
+      "lost": 1,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 22,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -4.085862755775452,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 23,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -8.202984929084778,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 24,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -5.867155194282532,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 25,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -4.398338794708252,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 26,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -3.6092907190322876,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 27,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -7.03125,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    }
+  ],
+  "action_first": [
+    {
+      "block": 0,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 31,
+      "ties": 0,
+      "mean_signed": 0.01320467609912157,
+      "lost": 14,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        10,
+        4,
+        2,
+        15
+      ]
+    },
+    {
+      "block": 1,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": -0.061168866232037544,
+      "lost": 13,
+      "gained": 23,
+      "quartets": 0,
+      "cells": [
+        4,
+        3,
+        10,
+        15
+      ]
+    },
+    {
+      "block": 2,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 28,
+      "ties": 0,
+      "mean_signed": -0.13869701279327273,
+      "lost": 10,
+      "gained": 24,
+      "quartets": 0,
+      "cells": [
+        0,
+        8,
+        13,
+        7
+      ]
+    },
+    {
+      "block": 3,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.002068856731057167,
+      "lost": 13,
+      "gained": 23,
+      "quartets": 0,
+      "cells": [
+        4,
+        4,
+        10,
+        14
+      ]
+    },
+    {
+      "block": 4,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 34,
+      "ties": 0,
+      "mean_signed": 0.06813500681892037,
+      "lost": 14,
+      "gained": 22,
+      "quartets": 0,
+      "cells": [
+        4,
+        13,
+        11,
+        6
+      ]
+    },
+    {
+      "block": 5,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": -0.05870812572538853,
+      "lost": 14,
+      "gained": 24,
+      "quartets": 0,
+      "cells": [
+        8,
+        13,
+        5,
+        6
+      ]
+    },
+    {
+      "block": 6,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 33,
+      "ties": 0,
+      "mean_signed": 0.111945029348135,
+      "lost": 14,
+      "gained": 23,
+      "quartets": 0,
+      "cells": [
+        4,
+        14,
+        10,
+        5
+      ]
+    },
+    {
+      "block": 7,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.07050509378314018,
+      "lost": 14,
+      "gained": 24,
+      "quartets": 0,
+      "cells": [
+        8,
+        14,
+        5,
+        5
+      ]
+    },
+    {
+      "block": 8,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.34429819509387016,
+      "lost": 10,
+      "gained": 20,
+      "quartets": 0,
+      "cells": [
+        14,
+        8,
+        3,
+        7
+      ]
+    },
+    {
+      "block": 9,
+      "n": 64,
+      "native_correct": 7,
+      "correct": 34,
+      "ties": 0,
+      "mean_signed": 0.4033707156777382,
+      "lost": 12,
+      "gained": 20,
+      "quartets": 0,
+      "cells": [
+        14,
+        10,
+        3,
+        7
+      ]
+    },
+    {
+      "block": 10,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 34,
+      "ties": 0,
+      "mean_signed": 0.14650211110711098,
+      "lost": 14,
+      "gained": 22,
+      "quartets": 0,
+      "cells": [
+        5,
+        13,
+        10,
+        6
+      ]
+    },
+    {
+      "block": 11,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 33,
+      "ties": 0,
+      "mean_signed": 0.17812654376029968,
+      "lost": 11,
+      "gained": 20,
+      "quartets": 0,
+      "cells": [
+        2,
+        14,
+        15,
+        2
+      ]
+    },
+    {
+      "block": 12,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 31,
+      "ties": 0,
+      "mean_signed": 0.19813870266079903,
+      "lost": 10,
+      "gained": 21,
+      "quartets": 0,
+      "cells": [
+        0,
+        15,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 13,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 33,
+      "ties": 0,
+      "mean_signed": 0.11296878010034561,
+      "lost": 13,
+      "gained": 22,
+      "quartets": 0,
+      "cells": [
+        1,
+        14,
+        14,
+        4
+      ]
+    },
+    {
+      "block": 14,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 33,
+      "ties": 0,
+      "mean_signed": 0.18660297244787216,
+      "lost": 12,
+      "gained": 21,
+      "quartets": 0,
+      "cells": [
+        1,
+        15,
+        15,
+        2
+      ]
+    },
+    {
+      "block": 15,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 34,
+      "ties": 0,
+      "mean_signed": 0.2317911610007286,
+      "lost": 14,
+      "gained": 22,
+      "quartets": 0,
+      "cells": [
+        2,
+        14,
+        13,
+        5
+      ]
+    },
+    {
+      "block": 16,
+      "n": 64,
+      "native_correct": 1,
+      "correct": 34,
+      "ties": 0,
+      "mean_signed": 0.17872466146945953,
+      "lost": 13,
+      "gained": 21,
+      "quartets": 0,
+      "cells": [
+        0,
+        16,
+        16,
+        2
+      ]
+    },
+    {
+      "block": 17,
+      "n": 64,
+      "native_correct": 3,
+      "correct": 31,
+      "ties": 0,
+      "mean_signed": 0.2665286511182785,
+      "lost": 10,
+      "gained": 21,
+      "quartets": 0,
+      "cells": [
+        0,
+        15,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 18,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.26594511419534683,
+      "lost": 10,
+      "gained": 20,
+      "quartets": 0,
+      "cells": [
+        1,
+        13,
+        16,
+        2
+      ]
+    },
+    {
+      "block": 19,
+      "n": 64,
+      "native_correct": 1,
+      "correct": 37,
+      "ties": 0,
+      "mean_signed": 0.6893473863601685,
+      "lost": 5,
+      "gained": 10,
+      "quartets": 1,
+      "cells": [
+        10,
+        10,
+        16,
+        1
+      ]
+    },
+    {
+      "block": 20,
+      "n": 64,
+      "native_correct": 9,
+      "correct": 44,
+      "ties": 0,
+      "mean_signed": 0.8356593623757362,
+      "lost": 6,
+      "gained": 4,
+      "quartets": 2,
+      "cells": [
+        16,
+        8,
+        14,
+        6
+      ]
+    },
+    {
+      "block": 21,
+      "n": 64,
+      "native_correct": 35,
+      "correct": 42,
+      "ties": 0,
+      "mean_signed": 1.2090024650096893,
+      "lost": 0,
+      "gained": 0,
+      "quartets": 3,
+      "cells": [
+        16,
+        10,
+        11,
+        5
+      ]
+    },
+    {
+      "block": 22,
+      "n": 64,
+      "native_correct": 32,
+      "correct": 42,
+      "ties": 0,
+      "mean_signed": 2.121467560529709,
+      "lost": 0,
+      "gained": 0,
+      "quartets": 3,
+      "cells": [
+        16,
+        10,
+        11,
+        5
+      ]
+    },
+    {
+      "block": 23,
+      "n": 64,
+      "native_correct": 40,
+      "correct": 40,
+      "ties": 0,
+      "mean_signed": 3.8372135758399963,
+      "lost": 0,
+      "gained": 2,
+      "quartets": 2,
+      "cells": [
+        16,
+        10,
+        11,
+        3
+      ]
+    },
+    {
+      "block": 24,
+      "n": 64,
+      "native_correct": 42,
+      "correct": 42,
+      "ties": 0,
+      "mean_signed": 2.775754004716873,
+      "lost": 0,
+      "gained": 0,
+      "quartets": 3,
+      "cells": [
+        16,
+        10,
+        11,
+        5
+      ]
+    },
+    {
+      "block": 25,
+      "n": 64,
+      "native_correct": 42,
+      "correct": 42,
+      "ties": 0,
+      "mean_signed": 2.3365703225135803,
+      "lost": 0,
+      "gained": 0,
+      "quartets": 3,
+      "cells": [
+        16,
+        10,
+        11,
+        5
+      ]
+    },
+    {
+      "block": 26,
+      "n": 64,
+      "native_correct": 42,
+      "correct": 42,
+      "ties": 0,
+      "mean_signed": 1.8194629549980164,
+      "lost": 0,
+      "gained": 0,
+      "quartets": 3,
+      "cells": [
+        16,
+        10,
+        11,
+        5
+      ]
+    },
+    {
+      "block": 27,
+      "n": 64,
+      "native_correct": 41,
+      "correct": 42,
+      "ties": 0,
+      "mean_signed": 3.7402330935001373,
+      "lost": 0,
+      "gained": 0,
+      "quartets": 3,
+      "cells": [
+        16,
+        10,
+        11,
+        5
+      ]
+    }
+  ],
+  "action_move": [
+    {
+      "block": 0,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 26,
+      "ties": 0,
+      "mean_signed": -0.1426463071256876,
+      "lost": 8,
+      "gained": 23,
+      "quartets": 0,
+      "cells": [
+        3,
+        7,
+        6,
+        10
+      ]
+    },
+    {
+      "block": 1,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 28,
+      "ties": 0,
+      "mean_signed": -0.08908417820930481,
+      "lost": 9,
+      "gained": 22,
+      "quartets": 0,
+      "cells": [
+        4,
+        3,
+        6,
+        15
+      ]
+    },
+    {
+      "block": 2,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 26,
+      "ties": 0,
+      "mean_signed": -0.17108334321528673,
+      "lost": 9,
+      "gained": 24,
+      "quartets": 0,
+      "cells": [
+        2,
+        9,
+        7,
+        8
+      ]
+    },
+    {
+      "block": 3,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 28,
+      "ties": 0,
+      "mean_signed": -0.169024171307683,
+      "lost": 9,
+      "gained": 22,
+      "quartets": 0,
+      "cells": [
+        4,
+        3,
+        6,
+        15
+      ]
+    },
+    {
+      "block": 4,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 35,
+      "ties": 0,
+      "mean_signed": 0.10681270901113749,
+      "lost": 16,
+      "gained": 22,
+      "quartets": 0,
+      "cells": [
+        2,
+        16,
+        15,
+        2
+      ]
+    },
+    {
+      "block": 5,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 34,
+      "ties": 0,
+      "mean_signed": -0.07826603576540947,
+      "lost": 16,
+      "gained": 23,
+      "quartets": 0,
+      "cells": [
+        2,
+        16,
+        15,
+        1
+      ]
+    },
+    {
+      "block": 6,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.17970053665339947,
+      "lost": 17,
+      "gained": 26,
+      "quartets": 0,
+      "cells": [
+        1,
+        15,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 7,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 33,
+      "ties": 0,
+      "mean_signed": 0.21760842204093933,
+      "lost": 17,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        1,
+        16,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 8,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 34,
+      "ties": 0,
+      "mean_signed": 0.413783174008131,
+      "lost": 13,
+      "gained": 20,
+      "quartets": 0,
+      "cells": [
+        13,
+        11,
+        9,
+        1
+      ]
+    },
+    {
+      "block": 9,
+      "n": 64,
+      "native_correct": 10,
+      "correct": 37,
+      "ties": 0,
+      "mean_signed": 0.43861444666981697,
+      "lost": 14,
+      "gained": 18,
+      "quartets": 0,
+      "cells": [
+        14,
+        13,
+        9,
+        1
+      ]
+    },
+    {
+      "block": 10,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 33,
+      "ties": 0,
+      "mean_signed": 0.12458298727869987,
+      "lost": 17,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        1,
+        16,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 11,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.07770240306854248,
+      "lost": 16,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        0,
+        16,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 12,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.1235184483230114,
+      "lost": 16,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        0,
+        16,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 13,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": -0.010269589722156525,
+      "lost": 16,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        0,
+        15,
+        16,
+        1
+      ]
+    },
+    {
+      "block": 14,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.10984862595796585,
+      "lost": 16,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        0,
+        16,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 15,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": -0.12039529532194138,
+      "lost": 16,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        0,
+        16,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 16,
+      "n": 64,
+      "native_correct": 1,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": -0.1783023104071617,
+      "lost": 16,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        0,
+        16,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 17,
+      "n": 64,
+      "native_correct": 3,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.04389840364456177,
+      "lost": 16,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        0,
+        16,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 18,
+      "n": 64,
+      "native_correct": 0,
+      "correct": 32,
+      "ties": 0,
+      "mean_signed": 0.08833444863557816,
+      "lost": 16,
+      "gained": 25,
+      "quartets": 0,
+      "cells": [
+        0,
+        16,
+        16,
+        0
+      ]
+    },
+    {
+      "block": 19,
+      "n": 64,
+      "native_correct": 5,
+      "correct": 35,
+      "ties": 0,
+      "mean_signed": 0.7679523825645447,
+      "lost": 10,
+      "gained": 16,
+      "quartets": 0,
+      "cells": [
+        2,
+        16,
+        9,
+        8
+      ]
+    },
+    {
+      "block": 20,
+      "n": 64,
+      "native_correct": 30,
+      "correct": 47,
+      "ties": 0,
+      "mean_signed": 0.8060171455144882,
+      "lost": 10,
+      "gained": 4,
+      "quartets": 1,
+      "cells": [
+        15,
+        14,
+        4,
+        14
+      ]
+    },
+    {
+      "block": 21,
+      "n": 64,
+      "native_correct": 36,
+      "correct": 46,
+      "ties": 0,
+      "mean_signed": 0.9108397215604782,
+      "lost": 5,
+      "gained": 0,
+      "quartets": 0,
+      "cells": [
+        14,
+        16,
+        0,
+        16
+      ]
+    },
+    {
+      "block": 22,
+      "n": 64,
+      "native_correct": 34,
+      "correct": 46,
+      "ties": 0,
+      "mean_signed": 2.5736035853624344,
+      "lost": 5,
+      "gained": 0,
+      "quartets": 0,
+      "cells": [
+        14,
+        16,
+        0,
+        16
+      ]
+    },
+    {
+      "block": 23,
+      "n": 64,
+      "native_correct": 38,
+      "correct": 39,
+      "ties": 0,
+      "mean_signed": 4.400933340191841,
+      "lost": 0,
+      "gained": 2,
+      "quartets": 0,
+      "cells": [
+        9,
+        16,
+        0,
+        14
+      ]
+    },
+    {
+      "block": 24,
+      "n": 64,
+      "native_correct": 42,
+      "correct": 42,
+      "ties": 0,
+      "mean_signed": 3.268446147441864,
+      "lost": 1,
+      "gained": 0,
+      "quartets": 1,
+      "cells": [
+        9,
+        16,
+        1,
+        16
+      ]
+    },
+    {
+      "block": 25,
+      "n": 64,
+      "native_correct": 42,
+      "correct": 42,
+      "ties": 0,
+      "mean_signed": 2.70213221013546,
+      "lost": 1,
+      "gained": 0,
+      "quartets": 1,
+      "cells": [
+        9,
+        16,
+        1,
+        16
+      ]
+    },
+    {
+      "block": 26,
+      "n": 64,
+      "native_correct": 42,
+      "correct": 42,
+      "ties": 0,
+      "mean_signed": 1.9867589622735977,
+      "lost": 1,
+      "gained": 0,
+      "quartets": 1,
+      "cells": [
+        9,
+        16,
+        1,
+        16
+      ]
+    },
+    {
+      "block": 27,
+      "n": 64,
+      "native_correct": 39,
+      "correct": 41,
+      "ties": 0,
+      "mean_signed": 3.998045861721039,
+      "lost": 0,
+      "gained": 0,
+      "quartets": 0,
+      "cells": [
+        9,
+        16,
+        0,
+        16
+      ]
+    }
+  ],
+  "short_empty": [
+    {
+      "block": 0,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.0019399374723434448,
+      "lost": 2,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 1,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.007297128438949585,
+      "lost": 2,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 2,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.0005107522010803223,
+      "lost": 2,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 3,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.01345747709274292,
+      "lost": 2,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 4,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.03411877155303955,
+      "lost": 2,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 5,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.049403682351112366,
+      "lost": 2,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 6,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -3.528594970703125e-05,
+      "lost": 2,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 7,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.02775198221206665,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 8,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.047973573207855225,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 9,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.021999239921569824,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 10,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 7,
+      "ties": 0,
+      "mean_signed": -0.03928559273481369,
+      "lost": 1,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 11,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.05737465247511864,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 12,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.006000906229019165,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 13,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.03898513689637184,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 14,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.09571871161460876,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 15,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.0008094087243080139,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 16,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.08132494986057281,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 17,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.4251255393028259,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 18,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.04711470007896423,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 19,
+      "n": 16,
+      "native_correct": 5,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.9152890145778656,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 20,
+      "n": 16,
+      "native_correct": 8,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.8928470611572266,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 21,
+      "n": 16,
+      "native_correct": 8,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 1.304628998041153,
+      "lost": 0,
+      "gained": 6,
+      "pairs": 0
+    },
+    {
+      "block": 22,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 14,
+      "ties": 0,
+      "mean_signed": 2.4066315293312073,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 6
+    },
+    {
+      "block": 23,
+      "n": 16,
+      "native_correct": 9,
+      "correct": 13,
+      "ties": 0,
+      "mean_signed": 4.310992240905762,
+      "lost": 0,
+      "gained": 1,
+      "pairs": 5
+    },
+    {
+      "block": 24,
+      "n": 16,
+      "native_correct": 14,
+      "correct": 14,
+      "ties": 0,
+      "mean_signed": 3.417751729488373,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 6
+    },
+    {
+      "block": 25,
+      "n": 16,
+      "native_correct": 14,
+      "correct": 14,
+      "ties": 0,
+      "mean_signed": 2.9846771955490112,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 6
+    },
+    {
+      "block": 26,
+      "n": 16,
+      "native_correct": 14,
+      "correct": 14,
+      "ties": 0,
+      "mean_signed": 2.3999135494232178,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 6
+    },
+    {
+      "block": 27,
+      "n": 16,
+      "native_correct": 14,
+      "correct": 14,
+      "ties": 0,
+      "mean_signed": 5.0158679485321045,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 6
+    }
+  ],
+  "short_prefill": [
+    {
+      "block": 0,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.0019529461860656738,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 1,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.001955583691596985,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 2,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.0019817203283309937,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 3,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.025426514446735382,
+      "lost": 5,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 4,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.09144503995776176,
+      "lost": 5,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 5,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.009952142834663391,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 6,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.007104888558387756,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 7,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.001931518316268921,
+      "lost": 5,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 8,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.008102566003799438,
+      "lost": 5,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 9,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.0739438533782959,
+      "lost": 5,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 10,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 7,
+      "ties": 0,
+      "mean_signed": -0.06330996751785278,
+      "lost": 7,
+      "gained": 4,
+      "pairs": 0
+    },
+    {
+      "block": 11,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.05210691690444946,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 12,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.00034287571907043457,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 13,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.01629018783569336,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 14,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.06276074051856995,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 15,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.007147431373596191,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 16,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.010887712240219116,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 17,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.3328266441822052,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 18,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.21891817450523376,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 19,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.8034104704856873,
+      "lost": 7,
+      "gained": 3,
+      "pairs": 0
+    },
+    {
+      "block": 20,
+      "n": 16,
+      "native_correct": 4,
+      "correct": 4,
+      "ties": 0,
+      "mean_signed": -0.39083707332611084,
+      "lost": 1,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 21,
+      "n": 16,
+      "native_correct": 8,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.20317232608795166,
+      "lost": 4,
+      "gained": 0,
+      "pairs": 1
+    },
+    {
+      "block": 22,
+      "n": 16,
+      "native_correct": 4,
+      "correct": 4,
+      "ties": 0,
+      "mean_signed": -1.3358917236328125,
+      "lost": 1,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 23,
+      "n": 16,
+      "native_correct": 2,
+      "correct": 2,
+      "ties": 0,
+      "mean_signed": -3.320291519165039,
+      "lost": 0,
+      "gained": 2,
+      "pairs": 1
+    },
+    {
+      "block": 24,
+      "n": 16,
+      "native_correct": 2,
+      "correct": 2,
+      "ties": 0,
+      "mean_signed": -1.8515628576278687,
+      "lost": 0,
+      "gained": 2,
+      "pairs": 0
+    },
+    {
+      "block": 25,
+      "n": 16,
+      "native_correct": 5,
+      "correct": 4,
+      "ties": 0,
+      "mean_signed": -1.1328059434890747,
+      "lost": 1,
+      "gained": 1,
+      "pairs": 1
+    },
+    {
+      "block": 26,
+      "n": 16,
+      "native_correct": 5,
+      "correct": 4,
+      "ties": 0,
+      "mean_signed": -0.8749994039535522,
+      "lost": 1,
+      "gained": 1,
+      "pairs": 1
+    },
+    {
+      "block": 27,
+      "n": 16,
+      "native_correct": 4,
+      "correct": 4,
+      "ties": 0,
+      "mean_signed": -1.65625,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 1
+    }
+  ],
+  "explain_empty": [
+    {
+      "block": 0,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.005857586860656738,
+      "lost": 0,
+      "gained": 4,
+      "pairs": 0
+    },
+    {
+      "block": 1,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.0014409124851226807,
+      "lost": 0,
+      "gained": 4,
+      "pairs": 0
+    },
+    {
+      "block": 2,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.00296744704246521,
+      "lost": 0,
+      "gained": 4,
+      "pairs": 0
+    },
+    {
+      "block": 3,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.00387650728225708,
+      "lost": 0,
+      "gained": 4,
+      "pairs": 0
+    },
+    {
+      "block": 4,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.025916874408721924,
+      "lost": 0,
+      "gained": 4,
+      "pairs": 0
+    },
+    {
+      "block": 5,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.03660851716995239,
+      "lost": 0,
+      "gained": 4,
+      "pairs": 0
+    },
+    {
+      "block": 6,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.03356832265853882,
+      "lost": 0,
+      "gained": 4,
+      "pairs": 0
+    },
+    {
+      "block": 7,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.04715035855770111,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 8,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.09026983380317688,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 9,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.0494634211063385,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 10,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.02671647071838379,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 11,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.06618593633174896,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 12,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.03290383517742157,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 13,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.02991575002670288,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 14,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.009639754891395569,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 15,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.09086336195468903,
+      "lost": 0,
+      "gained": 4,
+      "pairs": 0
+    },
+    {
+      "block": 16,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.27783676236867905,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 17,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.4471166878938675,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 18,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.20221558213233948,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 19,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.10730171203613281,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 20,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.2235603630542755,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 21,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.35331979393959045,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 22,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.48208752274513245,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 23,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.6575201749801636,
+      "lost": 4,
+      "gained": 8,
+      "pairs": 0
+    },
+    {
+      "block": 24,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 14,
+      "ties": 0,
+      "mean_signed": 0.8576475977897644,
+      "lost": 4,
+      "gained": 2,
+      "pairs": 6
+    },
+    {
+      "block": 25,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 16,
+      "ties": 0,
+      "mean_signed": 0.8536821603775024,
+      "lost": 4,
+      "gained": 0,
+      "pairs": 8
+    },
+    {
+      "block": 26,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 12,
+      "ties": 0,
+      "mean_signed": 0.6828374862670898,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 4
+    },
+    {
+      "block": 27,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 12,
+      "ties": 0,
+      "mean_signed": 1.546876072883606,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 4
+    }
+  ],
+  "explain_prefill": [
+    {
+      "block": 0,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.0058605968952178955,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 1,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.002931922674179077,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 2,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.008763536810874939,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 3,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.024734601378440857,
+      "lost": 7,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 4,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 9,
+      "ties": 0,
+      "mean_signed": 0.08852215483784676,
+      "lost": 8,
+      "gained": 0,
+      "pairs": 1
+    },
+    {
+      "block": 5,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.002264678478240967,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 6,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.008932188153266907,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 7,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 9,
+      "ties": 0,
+      "mean_signed": -0.011335641145706177,
+      "lost": 8,
+      "gained": 0,
+      "pairs": 1
+    },
+    {
+      "block": 8,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.025283098220825195,
+      "lost": 7,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 9,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.05542171001434326,
+      "lost": 7,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 10,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 7,
+      "ties": 0,
+      "mean_signed": -0.018135011196136475,
+      "lost": 7,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 11,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.03555324673652649,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 12,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.07545113563537598,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 13,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.009768277406692505,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 14,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": 0.044368207454681396,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 15,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.01520952582359314,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 16,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.06930625438690186,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 17,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.5324494242668152,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 18,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -0.5917443335056305,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 19,
+      "n": 16,
+      "native_correct": 0,
+      "correct": 8,
+      "ties": 0,
+      "mean_signed": -1.6973416805267334,
+      "lost": 8,
+      "gained": 1,
+      "pairs": 0
+    },
+    {
+      "block": 20,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -1.4879206418991089,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 21,
+      "n": 16,
+      "native_correct": 3,
+      "correct": 2,
+      "ties": 0,
+      "mean_signed": -1.0390080213546753,
+      "lost": 1,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 22,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -4.085862755775452,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 23,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -8.202984929084778,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 24,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -5.867155194282532,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 25,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -4.398338794708252,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 26,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -3.6092907190322876,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    },
+    {
+      "block": 27,
+      "n": 16,
+      "native_correct": 1,
+      "correct": 1,
+      "ties": 0,
+      "mean_signed": -7.03125,
+      "lost": 0,
+      "gained": 0,
+      "pairs": 0
+    }
+  ]
+}
