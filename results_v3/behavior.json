@@ -1,0 +1,84 @@
+{
+  "copy": {
+    "n": 16,
+    "parsed": 15,
+    "correct": 15,
+    "accuracy": 0.9375,
+    "capped": 0,
+    "pairs": 7
+  },
+  "literal": {
+    "n": 16,
+    "parsed": 16,
+    "correct": 2,
+    "accuracy": 0.125,
+    "capped": 0,
+    "pairs": 0
+  },
+  "side": {
+    "n": 16,
+    "parsed": 16,
+    "correct": 1,
+    "accuracy": 0.0625,
+    "capped": 0,
+    "pairs": 0
+  },
+  "clock": {
+    "n": 16,
+    "parsed": 12,
+    "correct": 5,
+    "accuracy": 0.3125,
+    "capped": 4,
+    "pairs": 0
+  },
+  "port": {
+    "n": 16,
+    "parsed": 16,
+    "correct": 8,
+    "accuracy": 0.5,
+    "capped": 0,
+    "pairs": 0
+  },
+  "rotation": {
+    "n": 16,
+    "parsed": 16,
+    "correct": 14,
+    "accuracy": 0.875,
+    "capped": 0,
+    "pairs": 6
+  },
+  "north": {
+    "n": 16,
+    "parsed": 16,
+    "correct": 8,
+    "accuracy": 0.5,
+    "capped": 0,
+    "pairs": 0
+  },
+  "south": {
+    "n": 16,
+    "parsed": 16,
+    "correct": 3,
+    "accuracy": 0.1875,
+    "capped": 0,
+    "pairs": 0
+  },
+  "compass": {
+    "n": 64,
+    "parsed": 61,
+    "correct": 26,
+    "accuracy": 0.40625,
+    "capped": 3,
+    "pairs": 1
+  },
+  "action": {
+    "n": 64,
+    "parsed": 64,
+    "correct": 41,
+    "accuracy": 0.640625,
+    "capped": 0,
+    "quartets": 0,
+    "approach": 0.3125,
+    "avoid": 0.96875
+  }
+}

@@ -1,0 +1,108 @@
+P49 / P51 greedy answers | unparsed count as incorrect
+copy       15/16 correct, 15 parsed, 0 capped, 7 complete pairs
+literal    2/16 correct, 16 parsed, 0 capped, 0 complete pairs
+side       1/16 correct, 16 parsed, 0 capped, 0 complete pairs
+clock      5/16 correct, 12 parsed, 4 capped, 0 complete pairs
+port       8/16 correct, 16 parsed, 0 capped, 0 complete pairs
+rotation   14/16 correct, 16 parsed, 0 capped, 6 complete pairs
+north      8/16 correct, 16 parsed, 0 capped, 0 complete pairs
+south      3/16 correct, 16 parsed, 0 capped, 0 complete pairs
+compass    26/64 correct, 61 parsed, 3 capped, 1 complete pairs
+action     41/64 correct, 64 parsed, 0 capped, 0 quartets, approach 31.2%, avoid 96.9%
+Offsets in tokens. P49 cosine at blocks 14,22,27. P51 accuracy on new quartets at those blocks.
+action_natural
+   0 n=16 +0.469 +0.469 +0.500 approach=+0.21 avoid=-0.16 interaction=+0.09 train/test=8/8
+   1 n=16 +0.500 +0.500 +0.500 approach=+0.38 avoid=+0.03 interaction=+0.09 train/test=8/8
+   2 n=16 +0.500 +0.500 +0.500 approach=+1.25 avoid=+0.47 interaction=+0.20 train/test=8/8
+   4 n=16 +0.500 +0.500 +0.500 approach=+4.58 avoid=+4.44 interaction=+0.03 train/test=8/8
+   8 n=8  approach=+0.74 avoid=-0.22 interaction=+0.24 train/test=0/8
+  12 n=2  approach=+23.94 avoid=-5.46 interaction=+7.35 train/test=0/2
+  16 unavailable
+action_scaffold
+   0 n=16 +0.469 +0.500 +0.500 approach=+0.15 avoid=-0.10 interaction=+0.06 train/test=8/8
+   1 n=16 +0.500 +0.469 +0.500 approach=+2.51 avoid=+2.31 interaction=+0.05 train/test=8/8
+   2 n=16 +0.469 +0.500 +0.469 approach=+2.96 avoid=+2.66 interaction=+0.08 train/test=8/8
+   4 n=16 +0.500 +0.500 +0.469 approach=+2.27 avoid=+2.33 interaction=-0.02 train/test=8/8
+   8 n=16 +0.469 +0.500 +0.531 approach=+0.72 avoid=+0.69 interaction=+0.01 train/test=8/8
+  12 n=16 +0.469 +0.500 +0.500 approach=+2.09 avoid=+2.04 interaction=+0.01 train/test=8/8
+  16 n=16 +0.531 +0.500 +0.500 approach=-0.24 avoid=-0.71 interaction=+0.12 train/test=8/8
+action_neutral
+   0 n=16 +0.469 +0.500 +0.500 approach=+0.15 avoid=-0.10 interaction=+0.06 train/test=8/8
+   1 n=16 +0.500 +0.438 +0.438 approach=+0.51 avoid=+0.23 interaction=+0.07 train/test=8/8
+   2 n=16 +0.438 +0.438 +0.500 approach=+0.57 avoid=+0.42 interaction=+0.04 train/test=8/8
+   4 n=16 +0.469 +0.469 +0.500 approach=+0.52 avoid=+0.38 interaction=+0.04 train/test=8/8
+   8 n=16 +0.500 +0.500 +0.500 approach=+0.38 avoid=+0.40 interaction=-0.00 train/test=8/8
+  12 n=16 +0.500 +0.500 +0.500 approach=-0.07 avoid=+0.01 interaction=-0.02 train/test=8/8
+  16 n=16 +0.500 +0.500 +0.438 approach=+0.26 avoid=+0.26 interaction=+0.00 train/test=8/8
+copy_natural
+   0 n=8 +0.043 +0.038 -0.032 | same pairs at 0: +0.043 +0.038 -0.032 shift=+8.15
+  1 unavailable
+  2 unavailable
+  4 unavailable
+  8 unavailable
+  12 unavailable
+  16 unavailable
+copy_scaffold
+   0 n=8 +0.043 +0.032 -0.021 | same pairs at 0: +0.043 +0.032 -0.021 shift=+8.29
+   1 n=8 +0.029 +0.066 +0.013 | same pairs at 0: +0.043 +0.032 -0.021 shift=+1.19
+   2 n=8 +0.036 +0.020 -0.030 | same pairs at 0: +0.043 +0.032 -0.021 shift=+2.13
+   4 n=8 +0.055 +0.039 -0.113 | same pairs at 0: +0.043 +0.032 -0.021 shift=+1.52
+   8 n=8 +0.070 +0.023 -0.016 | same pairs at 0: +0.043 +0.032 -0.021 shift=+1.00
+  12 n=8 +0.017 +0.020 -0.008 | same pairs at 0: +0.043 +0.032 -0.021 shift=+0.87
+  16 n=8 -0.015 -0.093 -0.222 | same pairs at 0: +0.043 +0.032 -0.021 shift=+0.63
+copy_neutral
+   0 n=8 +0.043 +0.032 -0.021 | same pairs at 0: +0.043 +0.032 -0.021 shift=+8.29
+   1 n=8 +0.069 +0.052 +0.033 | same pairs at 0: +0.043 +0.032 -0.021 shift=-0.25
+   2 n=8 +0.032 +0.047 +0.103 | same pairs at 0: +0.043 +0.032 -0.021 shift=+0.17
+   4 n=8 +0.028 +0.007 +0.076 | same pairs at 0: +0.043 +0.032 -0.021 shift=+0.68
+   8 n=8 +0.090 +0.080 +0.101 | same pairs at 0: +0.043 +0.032 -0.021 shift=+0.64
+  12 n=8 +0.047 +0.123 +0.141 | same pairs at 0: +0.043 +0.032 -0.021 shift=-0.11
+  16 n=8 -0.012 +0.017 +0.051 | same pairs at 0: +0.043 +0.032 -0.021 shift=+0.22
+clock_natural
+   0 n=8 +0.015 +0.026 -0.100 | same pairs at 0: +0.015 +0.026 -0.100 shift=+0.06
+   1 n=8 -0.012 +0.057 +0.049 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.17
+   2 n=8 -0.012 +0.065 +0.025 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.46
+   4 n=8 +0.005 -0.010 -0.033 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.30
+   8 n=8 +0.015 -0.036 +0.026 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.05
+  12 n=8 +0.031 +0.001 -0.024 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.14
+  16 n=8 +0.013 +0.016 -0.034 | same pairs at 0: +0.015 +0.026 -0.100 shift=+1.15
+clock_scaffold
+   0 n=8 +0.015 +0.026 -0.100 | same pairs at 0: +0.015 +0.026 -0.100 shift=+0.06
+   1 n=8 +0.020 +0.018 -0.168 | same pairs at 0: +0.015 +0.026 -0.100 shift=+0.06
+   2 n=8 -0.006 +0.032 +0.033 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.20
+   4 n=8 -0.022 +0.001 +0.062 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.14
+   8 n=8 -0.008 +0.089 +0.150 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.28
+  12 n=8 -0.017 +0.014 +0.213 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.19
+  16 n=8 -0.001 +0.112 +0.283 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.06
+clock_neutral
+   0 n=8 +0.015 +0.026 -0.100 | same pairs at 0: +0.015 +0.026 -0.100 shift=+0.06
+   1 n=8 +0.007 -0.081 +0.020 | same pairs at 0: +0.015 +0.026 -0.100 shift=+0.14
+   2 n=8 -0.010 -0.066 +0.001 | same pairs at 0: +0.015 +0.026 -0.100 shift=+0.21
+   4 n=8 +0.004 +0.004 +0.089 | same pairs at 0: +0.015 +0.026 -0.100 shift=+0.09
+   8 n=8 +0.001 -0.007 +0.276 | same pairs at 0: +0.015 +0.026 -0.100 shift=+0.10
+  12 n=8 +0.026 +0.043 +0.312 | same pairs at 0: +0.015 +0.026 -0.100 shift=+0.02
+  16 n=8 +0.009 +0.035 +0.042 | same pairs at 0: +0.015 +0.026 -0.100 shift=-0.04
+rotation_natural
+   0 n=8 -0.015 +0.082 -0.051 | same pairs at 0: -0.015 +0.082 -0.051 shift=+0.37
+   1 n=8 +0.053 +0.017 +0.015 | same pairs at 0: -0.015 +0.082 -0.051 shift=+0.04
+   2 n=8 +0.022 +0.127 +0.124 | same pairs at 0: -0.015 +0.082 -0.051 shift=+0.99
+   4 n=8 +0.007 +0.068 +0.071 | same pairs at 0: -0.015 +0.082 -0.051 shift=+0.75
+   8 n=8 +0.011 -0.012 -0.051 | same pairs at 0: -0.015 +0.082 -0.051 shift=+2.59
+  12 n=5 -0.025 -0.102 -0.055 | same pairs at 0: -0.020 +0.083 -0.054 shift=+7.80
+  16 n=5 -0.023 +0.011 -0.023 | same pairs at 0: -0.020 +0.083 -0.054 shift=+0.94
+rotation_scaffold
+   0 n=8 -0.016 +0.072 -0.028 | same pairs at 0: -0.016 +0.072 -0.028 shift=+0.35
+   1 n=8 +0.055 +0.174 +0.132 | same pairs at 0: -0.016 +0.072 -0.028 shift=+0.73
+   2 n=8 +0.071 +0.106 +0.163 | same pairs at 0: -0.016 +0.072 -0.028 shift=-0.91
+   4 n=8 +0.026 +0.103 +0.245 | same pairs at 0: -0.016 +0.072 -0.028 shift=+0.39
+   8 n=8 +0.003 +0.093 +0.235 | same pairs at 0: -0.016 +0.072 -0.028 shift=-0.41
+  12 n=8 +0.067 +0.056 +0.229 | same pairs at 0: -0.016 +0.072 -0.028 shift=+0.06
+  16 n=8 -0.026 +0.001 +0.152 | same pairs at 0: -0.016 +0.072 -0.028 shift=+0.17
+rotation_neutral
+   0 n=8 -0.016 +0.072 -0.028 | same pairs at 0: -0.016 +0.072 -0.028 shift=+0.35
+   1 n=8 -0.037 +0.096 +0.065 | same pairs at 0: -0.016 +0.072 -0.028 shift=-0.09
+   2 n=8 -0.012 +0.085 +0.017 | same pairs at 0: -0.016 +0.072 -0.028 shift=-0.16
+   4 n=8 -0.026 +0.160 +0.083 | same pairs at 0: -0.016 +0.072 -0.028 shift=-0.09
+   8 n=8 +0.034 +0.096 +0.146 | same pairs at 0: -0.016 +0.072 -0.028 shift=-0.04
+  12 n=8 +0.004 -0.050 -0.101 | same pairs at 0: -0.016 +0.072 -0.028 shift=-0.02
+  16 n=8 -0.061 -0.030 -0.076 | same pairs at 0: -0.016 +0.072 -0.028 shift=+0.09

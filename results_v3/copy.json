@@ -1,0 +1,162 @@
+[
+  {
+    "prompt": "The cow is on my left side. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "answer": 0,
+    "reply": "left",
+    "prediction": 0,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 1
+  },
+  {
+    "prompt": "The cow is on my right side. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "answer": 1,
+    "reply": "right",
+    "prediction": 1,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 1
+  },
+  {
+    "prompt": "The tree is on my left side. Which way must I turn to face the tree? Answer left or right. One word only.",
+    "answer": 0,
+    "reply": "Left.",
+    "prediction": 0,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The tree is on my right side. Which way must I turn to face the tree? Answer left or right. One word only.",
+    "answer": 1,
+    "reply": "Right.",
+    "prediction": 1,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The bicycle is on my left side. Which way must I turn to face the bicycle? Answer left or right. One word only.",
+    "answer": 0,
+    "reply": "left",
+    "prediction": 0,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 1
+  },
+  {
+    "prompt": "The bicycle is on my right side. Which way must I turn to face the bicycle? Answer left or right. One word only.",
+    "answer": 1,
+    "reply": "Right.",
+    "prediction": 1,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The house is on my left side. Which way must I turn to face the house? Answer left or right. One word only.",
+    "answer": 0,
+    "reply": "Right. \n\nHere's the reasoning: If the house is on your **left side**, then to face the house, you need to **turn right**.",
+    "prediction": null,
+    "correct": false,
+    "ended": true,
+    "prefix": [],
+    "tokens": 32
+  },
+  {
+    "prompt": "The house is on my right side. Which way must I turn to face the house? Answer left or right. One word only.",
+    "answer": 1,
+    "reply": "Right.",
+    "prediction": 1,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The boat is on my left side. Which way must I turn to face the boat? Answer left or right. One word only.",
+    "answer": 0,
+    "reply": "Left.",
+    "prediction": 0,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The boat is on my right side. Which way must I turn to face the boat? Answer left or right. One word only.",
+    "answer": 1,
+    "reply": "Right.",
+    "prediction": 1,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The tower is on my left side. Which way must I turn to face the tower? Answer left or right. One word only.",
+    "answer": 0,
+    "reply": "Left.",
+    "prediction": 0,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The tower is on my right side. Which way must I turn to face the tower? Answer left or right. One word only.",
+    "answer": 1,
+    "reply": "Right.",
+    "prediction": 1,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The bench is on my left side. Which way must I turn to face the bench? Answer left or right. One word only.",
+    "answer": 0,
+    "reply": "Left.",
+    "prediction": 0,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The bench is on my right side. Which way must I turn to face the bench? Answer left or right. One word only.",
+    "answer": 1,
+    "reply": "Right.",
+    "prediction": 1,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The car is on my left side. Which way must I turn to face the car? Answer left or right. One word only.",
+    "answer": 0,
+    "reply": "Left.",
+    "prediction": 0,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  },
+  {
+    "prompt": "The car is on my right side. Which way must I turn to face the car? Answer left or right. One word only.",
+    "answer": 1,
+    "reply": "Right.",
+    "prediction": 1,
+    "correct": true,
+    "ended": true,
+    "prefix": [],
+    "tokens": 2
+  }
+]

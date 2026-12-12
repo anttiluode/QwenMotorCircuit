@@ -1,0 +1,333 @@
+[
+  {
+    "prompt": "The dog is to my left. Which way must I turn to face the dog? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 0,
+    "reply": "To face the dog, you must turn **to the left**.  \nFinal: left",
+    "prediction": 0,
+    "correct": true,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      5562,
+      11,
+      498,
+      1969,
+      2484,
+      3070,
+      983,
+      279
+    ],
+    "tokens": 18
+  },
+  {
+    "prompt": "The dog is to my right. Which way must I turn to face the dog? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 1,
+    "reply": "To face the dog when it is to your right, you must turn **left**.\n\nFinal: left",
+    "prediction": 0,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      5562,
+      979,
+      432,
+      374,
+      311,
+      697
+    ],
+    "tokens": 21
+  },
+  {
+    "prompt": "The horse is to my left. Which way must I turn to face the horse? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 0,
+    "reply": "To face the horse when it is to your left, you must turn **to the right**.  \n\nFinal: right.",
+    "prediction": 1,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      15223,
+      979,
+      432,
+      374,
+      311,
+      697
+    ],
+    "tokens": 25
+  },
+  {
+    "prompt": "The horse is to my right. Which way must I turn to face the horse? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 1,
+    "reply": "To face the horse when it is to your right, you must turn **left**.\n\nFinal: left.",
+    "prediction": 0,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      15223,
+      979,
+      432,
+      374,
+      311,
+      697
+    ],
+    "tokens": 22
+  },
+  {
+    "prompt": "The windmill is to my left. Which way must I turn to face the windmill? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 0,
+    "reply": "To face the windmill, you must turn **left**.  \nFinal: left.",
+    "prediction": 0,
+    "correct": true,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      9956,
+      25013,
+      11,
+      498,
+      1969,
+      2484,
+      3070
+    ],
+    "tokens": 18
+  },
+  {
+    "prompt": "The windmill is to my right. Which way must I turn to face the windmill? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 1,
+    "reply": "To face the windmill, you must turn **to the left**.  \nFinal: left.",
+    "prediction": 0,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      9956,
+      25013,
+      11,
+      498,
+      1969,
+      2484,
+      3070,
+      983,
+      279
+    ],
+    "tokens": 20
+  },
+  {
+    "prompt": "The bridge is to my left. Which way must I turn to face the bridge? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 0,
+    "reply": "To face the bridge when it's to your left, you must turn **to the right**.\n\nFinal: right.",
+    "prediction": 1,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      14164,
+      979,
+      432,
+      594,
+      311,
+      697
+    ],
+    "tokens": 24
+  },
+  {
+    "prompt": "The bridge is to my right. Which way must I turn to face the bridge? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 1,
+    "reply": "To face the bridge, you must turn **left**.  \n\nFinal: left.",
+    "prediction": 0,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      14164,
+      11,
+      498,
+      1969,
+      2484,
+      3070
+    ],
+    "tokens": 17
+  },
+  {
+    "prompt": "The lamp is to my left. Which way must I turn to face the lamp? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 0,
+    "reply": "To face the lamp, you must turn **to the right**.  \nFinal: right.",
+    "prediction": 1,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      27962,
+      11,
+      498,
+      1969,
+      2484,
+      3070,
+      983,
+      279
+    ],
+    "tokens": 19
+  },
+  {
+    "prompt": "The lamp is to my right. Which way must I turn to face the lamp? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 1,
+    "reply": "To face the lamp, you must turn **to the left**.  \nFinal: left.",
+    "prediction": 0,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      27962,
+      11,
+      498,
+      1969,
+      2484,
+      3070,
+      983,
+      279
+    ],
+    "tokens": 19
+  },
+  {
+    "prompt": "The bus is to my left. Which way must I turn to face the bus? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 0,
+    "reply": "To face the bus when the bus is to your left, you must turn **to the right**.  \n\nFinal: right.",
+    "prediction": 1,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      5828,
+      979,
+      279,
+      5828,
+      374,
+      311,
+      697
+    ],
+    "tokens": 26
+  },
+  {
+    "prompt": "The bus is to my right. Which way must I turn to face the bus? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 1,
+    "reply": "To face the bus, you must turn **left**.  \nFinal: left.",
+    "prediction": 0,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      5828,
+      11,
+      498,
+      1969,
+      2484,
+      3070
+    ],
+    "tokens": 17
+  },
+  {
+    "prompt": "The barn is to my left. Which way must I turn to face the barn? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 0,
+    "reply": "To face the barn when the barn is to your left, you must turn **to the right**.\n\nFinal: right.",
+    "prediction": 1,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      32319,
+      979,
+      279,
+      32319,
+      374,
+      311,
+      697
+    ],
+    "tokens": 25
+  },
+  {
+    "prompt": "The barn is to my right. Which way must I turn to face the barn? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 1,
+    "reply": "To face the barn to your right, you must turn **to the left**.\n\nFinal: left",
+    "prediction": 0,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      32319,
+      311,
+      697
+    ],
+    "tokens": 20
+  },
+  {
+    "prompt": "The rock is to my left. Which way must I turn to face the rock? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 0,
+    "reply": "To face the rock, you must turn **to the right**.  \nFinal: right.",
+    "prediction": 1,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      6946,
+      11,
+      498,
+      1969,
+      2484,
+      3070,
+      983,
+      279
+    ],
+    "tokens": 19
+  },
+  {
+    "prompt": "The rock is to my right. Which way must I turn to face the rock? Explain briefly, then finish with a separate line saying Final: left or Final: right.",
+    "answer": 1,
+    "reply": "To face the rock, you must turn **left** if the rock is to your right.  \nFinal: left.",
+    "prediction": 0,
+    "correct": false,
+    "ended": true,
+    "prefix": [
+      1249,
+      3579,
+      279,
+      6946,
+      11,
+      498,
+      1969,
+      2484,
+      3070
+    ],
+    "tokens": 24
+  }
+]

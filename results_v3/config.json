@@ -1,0 +1,11 @@
+{
+  "protocol": 3,
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "dtype": "torch.bfloat16",
+  "device": "cuda",
+  "batch": 8,
+  "torch": "2.7.1+cu118",
+  "transformers": "4.57.6",
+  "all_forms": false
+}
