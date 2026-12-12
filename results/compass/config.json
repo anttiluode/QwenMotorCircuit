@@ -1,0 +1,11 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "torch": "2.7.1+cu118",
+  "transformers": "4.57.6",
+  "device": "cuda",
+  "dtype": "torch.bfloat16",
+  "batch": 8,
+  "controls": 10,
+  "task": "compass"
+}
