@@ -1,0 +1,215 @@
+P55 equal-length contrast (True, 15.296875, 'I|face| toward the|', 'I|face| to the|')
+fresh I|face| toward the| 14/16 native=2 signed=+6.305 both=6
+fresh I|face| to the| 0/16 native=0 signed=-8.680 both=0
+goal 16/32 native=0 signed=+1.293 cells=[0, 8, 0, 8] quartets=0
+since 16/32 native=0 signed=+0.066 cells=[0, 8, 0, 8] quartets=0
+if 16/32 native=0 signed=-0.238 cells=[0, 8, 0, 8] quartets=0
+perspective_I_0 0/16 native=0 signed=-7.648 both=0
+perspective_you_0 3/16 native=0 signed=-3.422 both=0
+perspective_the robot_0 5/16 native=1 signed=-0.719 both=0
+perspective_I_1 14/16 native=14 signed=+1.656 both=6
+perspective_you_1 14/16 native=2 signed=+2.484 both=6
+perspective_the robot_1 15/16 native=0 signed=+4.156 both=7
+side 1/16 native=1 signed=-7.047 both=0
+copy 15/16 native=14 signed=+3.926 both=7
+short_empty 14/16 native=14 signed=+5.186 both=6
+short_prefill 4/16 native=5 signed=-1.594 both=1
+explain_empty 11/16 native=0 signed=+1.570 both=3
+action_move 41/64 native=41 signed=+3.904 cells=[9, 16, 0, 16] quartets=0
+matched 15_attn 1/16 native=0 signed=-6.367 both=0
+matched 15_mlp 0/16 native=0 signed=-7.789 both=0
+matched 15_res 8/16 native=8 signed=+0.719 both=2
+matched 16_attn 0/16 native=0 signed=-9.266 both=0
+matched 16_mlp 2/16 native=0 signed=-6.578 both=0
+matched 16_res 10/16 native=10 signed=+1.781 both=3
+matched 17_attn 3/16 native=0 signed=-4.203 both=0
+matched 17_mlp 0/16 native=0 signed=-7.898 both=0
+matched 17_res 10/16 native=10 signed=+2.062 both=3
+matched 18_attn 4/16 native=1 signed=-5.008 both=0
+matched 18_mlp 5/16 native=1 signed=-2.750 both=0
+matched 18_res 11/16 native=11 signed=+5.844 both=3
+matched 19_attn 2/16 native=0 signed=-5.289 both=0
+matched 19_mlp 8/16 native=1 signed=-1.422 both=2
+matched 19_res 11/16 native=10 signed=+6.570 both=3
+matched 20_attn 0/16 native=0 signed=-9.109 both=0
+matched 20_mlp 0/16 native=1 signed=-6.203 both=0
+matched 20_res 10/16 native=5 signed=+5.750 both=2
+matched 21_attn 0/16 native=0 signed=-9.711 both=0
+matched 21_mlp 0/16 native=0 signed=-7.898 both=0
+matched 21_res 10/16 native=4 signed=+5.836 both=2
+matched 22_attn 6/16 native=0 signed=-1.844 both=2
+matched 22_mlp 0/16 native=0 signed=-7.031 both=0
+matched 22_res 12/16 native=4 signed=+5.852 both=4
+matched 23_attn 1/16 native=0 signed=-6.828 both=0
+matched 23_mlp 4/16 native=1 signed=-3.172 both=0
+matched 23_res 12/16 native=4 signed=+6.031 both=4
+15_attn 1/16 native=1 signed=-5.734 both=0
+15_mlp 1/16 native=1 signed=-6.703 both=0
+15_both 1/16 native=1 signed=-7.656 both=0
+16_attn 1/16 native=1 signed=-7.328 both=0
+16_mlp 1/16 native=1 signed=-3.953 both=0
+16_both 0/16 native=0 signed=-5.203 both=0
+17_attn 1/16 native=1 signed=-4.891 both=0
+17_mlp 0/16 native=0 signed=-6.672 both=0
+17_both 2/16 native=3 signed=-3.531 both=0
+18_attn 1/16 native=1 signed=-8.609 both=0
+18_mlp 2/16 native=2 signed=-3.906 both=0
+18_both 2/16 native=2 signed=-4.906 both=0
+19_attn 1/16 native=1 signed=-6.438 both=0
+19_mlp 1/16 native=2 signed=-4.875 both=0
+19_both 1/16 native=1 signed=-4.203 both=0
+20_attn 0/16 native=0 signed=-8.812 both=0
+20_mlp 1/16 native=1 signed=-7.500 both=0
+20_both 0/16 native=0 signed=-10.219 both=0
+21_attn 0/16 native=0 signed=-8.820 both=0
+21_mlp 1/16 native=1 signed=-6.234 both=0
+21_both 1/16 native=1 signed=-8.078 both=0
+22_attn 1/16 native=1 signed=-4.141 both=0
+22_mlp 0/16 native=0 signed=-7.172 both=0
+22_both 0/16 native=0 signed=-4.344 both=0
+23_attn 1/16 native=1 signed=-6.656 both=0
+23_mlp 1/16 native=1 signed=-4.125 both=0
+23_both 1/16 native=1 signed=-4.281 both=0
+L17H0 5/16 native=5 signed=-1.766 both=0
+L22H8 3/16 native=3 signed=-2.469 both=0
+L19H13 1/16 native=1 signed=-6.094 both=0
+L22H7 1/16 native=1 signed=-6.234 both=0
+L16H0 1/16 native=1 signed=-6.266 both=0
+L18H14 1/16 native=1 signed=-6.344 both=0
+L22H14 1/16 native=1 signed=-6.359 both=0
+L18H7 1/16 native=1 signed=-6.516 both=0
+L15H3 1/16 native=1 signed=-6.594 both=0
+L21H0 1/16 native=1 signed=-6.594 both=0
+15_combined_-1 9/16 native=9 signed=+6.468 both=1
+15_combined_1 8/16 native=8 signed=-0.313 both=0
+15_prefix_only_-1 8/16 native=5 signed=+3.906 both=0
+15_prefix_only_1 8/16 native=8 signed=-1.219 both=0
+15_short_prefix_-1 9/16 native=9 signed=+6.405 both=1
+15_short_prefix_1 8/16 native=8 signed=-0.144 both=0
+15_matched_heads0_-1 12/16 native=12 signed=+2.731 both=4
+15_matched_heads0_1 15/16 native=7 signed=+3.318 both=7
+15_random0_-1 14/16 native=2 signed=+2.641 both=6
+15_random0_1 16/16 native=6 signed=+3.743 both=8
+15_matched_heads1_-1 14/16 native=14 signed=+3.166 both=6
+15_matched_heads1_1 10/16 native=8 signed=+1.772 both=2
+15_random1_-1 13/16 native=5 signed=+1.566 both=5
+15_random1_1 14/16 native=14 signed=+5.244 both=6
+15_matched_heads2_-1 14/16 native=1 signed=+1.960 both=6
+15_matched_heads2_1 13/16 native=13 signed=+3.036 both=5
+15_random2_-1 9/16 native=9 signed=+2.123 both=1
+15_random2_1 15/16 native=11 signed=+4.910 both=7
+17_combined_-1 9/16 native=9 signed=+4.968 both=1
+17_combined_1 9/16 native=9 signed=+1.219 both=1
+17_prefix_only_-1 8/16 native=7 signed=+4.752 both=0
+17_prefix_only_1 8/16 native=8 signed=+0.863 both=0
+17_short_prefix_-1 8/16 native=8 signed=+4.712 both=0
+17_short_prefix_1 9/16 native=9 signed=+1.625 both=1
+17_matched_heads0_-1 10/16 native=9 signed=+1.983 both=2
+17_matched_heads0_1 15/16 native=15 signed=+4.595 both=7
+17_random0_-1 14/16 native=14 signed=+3.731 both=6
+17_random0_1 14/16 native=10 signed=+3.345 both=6
+17_matched_heads1_-1 14/16 native=14 signed=+3.175 both=6
+17_matched_heads1_1 13/16 native=12 signed=+3.803 both=5
+17_random1_-1 13/16 native=3 signed=+3.210 both=5
+17_random1_1 16/16 native=16 signed=+5.307 both=8
+17_matched_heads2_-1 15/16 native=15 signed=+5.505 both=7
+17_matched_heads2_1 13/16 native=13 signed=+2.693 both=5
+17_random2_-1 15/16 native=14 signed=+3.768 both=7
+17_random2_1 15/16 native=15 signed=+3.892 both=7
+19_combined_-1 15/16 native=15 signed=+4.381 both=7
+19_combined_1 12/16 native=12 signed=+2.972 both=4
+19_prefix_only_-1 15/16 native=15 signed=+4.951 both=7
+19_prefix_only_1 12/16 native=12 signed=+2.578 both=4
+19_short_prefix_-1 15/16 native=15 signed=+4.469 both=7
+19_short_prefix_1 12/16 native=12 signed=+3.052 both=4
+19_matched_heads0_-1 15/16 native=15 signed=+3.783 both=7
+19_matched_heads0_1 14/16 native=14 signed=+4.192 both=6
+19_random0_-1 15/16 native=15 signed=+3.808 both=7
+19_random0_1 13/16 native=13 signed=+3.936 both=5
+19_matched_heads1_-1 15/16 native=15 signed=+3.851 both=7
+19_matched_heads1_1 13/16 native=13 signed=+3.816 both=5
+19_random1_-1 13/16 native=13 signed=+3.255 both=5
+19_random1_1 15/16 native=14 signed=+4.636 both=7
+19_matched_heads2_-1 15/16 native=7 signed=+4.141 both=7
+19_matched_heads2_1 13/16 native=13 signed=+3.717 both=5
+19_random2_-1 15/16 native=15 signed=+3.650 both=7
+19_random2_1 13/16 native=13 signed=+4.036 both=5
+opposite 1/16 native=1 signed=-5.156 both=0
+noise0 1/16 native=1 signed=-6.078 both=0
+noise1 1/16 native=1 signed=-7.656 both=0
+noise2 0/16 native=0 signed=-6.750 both=0
+baseline copy 15/16 native=14 signed=+3.926 both=7
+baseline side 1/16 native=1 signed=-7.047 both=0
+baseline move 41/64 native=41 signed=+3.904 cells=[9, 16, 0, 16] quartets=0
+baseline fresh 2/16 native=2 signed=-5.531 both=0
+baseline goal 16/32 native=0 signed=+1.293 cells=[0, 8, 0, 8] quartets=0
+baseline since 16/32 native=0 signed=+0.066 cells=[0, 8, 0, 8] quartets=0
+baseline if 16/32 native=0 signed=-0.238 cells=[0, 8, 0, 8] quartets=0
+baseline colors 24/24 native=0 signed=+3.882
+17_H0 copy 16/16 native=15 signed=+4.865 both=8
+17_H0 side 5/16 native=5 signed=-1.766 both=0
+17_H0 move 44/64 native=34 signed=+4.473 cells=[13, 14, 1, 16] quartets=0
+17_H0 fresh 7/16 native=7 signed=+0.016 both=2
+17_H0 goal 16/32 native=0 signed=+1.742 cells=[0, 8, 0, 8] quartets=0
+17_H0 since 16/32 native=0 signed=+0.699 cells=[0, 8, 0, 8] quartets=0
+17_H0 if 16/32 native=0 signed=+0.188 cells=[0, 8, 0, 8] quartets=0
+17_H0 colors 24/24 native=0 signed=+4.410
+22_H8 copy 15/16 native=15 signed=+4.653 both=7
+22_H8 side 3/16 native=3 signed=-2.469 both=0
+22_H8 move 43/64 native=34 signed=+3.762 cells=[10, 16, 1, 16] quartets=1
+22_H8 fresh 8/16 native=8 signed=-0.391 both=2
+22_H8 goal 16/32 native=0 signed=+0.699 cells=[0, 8, 0, 8] quartets=0
+22_H8 since 16/32 native=0 signed=-0.188 cells=[0, 8, 0, 8] quartets=0
+22_H8 if 16/32 native=0 signed=-0.574 cells=[0, 8, 0, 8] quartets=0
+22_H8 colors 24/24 native=0 signed=+4.764
+19_H13 copy 15/16 native=15 signed=+4.068 both=7
+19_H13 side 1/16 native=1 signed=-6.094 both=0
+19_H13 move 41/64 native=41 signed=+3.773 cells=[9, 16, 0, 16] quartets=0
+19_H13 fresh 2/16 native=2 signed=-4.688 both=0
+19_H13 goal 16/32 native=0 signed=+1.477 cells=[0, 8, 0, 8] quartets=0
+19_H13 since 16/32 native=0 signed=+0.051 cells=[0, 8, 0, 8] quartets=0
+19_H13 if 16/32 native=0 signed=-0.234 cells=[0, 8, 0, 8] quartets=0
+19_H13 colors 24/24 native=0 signed=+3.283
+22_H7 copy 14/16 native=14 signed=+3.652 both=6
+22_H7 side 1/16 native=1 signed=-6.234 both=0
+22_H7 move 41/64 native=41 signed=+3.541 cells=[9, 16, 0, 16] quartets=0
+22_H7 fresh 2/16 native=2 signed=-4.953 both=0
+22_H7 goal 16/32 native=0 signed=+1.273 cells=[0, 8, 0, 8] quartets=0
+22_H7 since 16/32 native=0 signed=+0.031 cells=[0, 8, 0, 8] quartets=0
+22_H7 if 16/32 native=0 signed=-0.266 cells=[0, 8, 0, 8] quartets=0
+22_H7 colors 24/24 native=0 signed=+4.794
+18_mlp copy 7/16 native=7 signed=+3.345 both=0
+18_mlp side 2/16 native=2 signed=-3.906 both=0
+18_mlp move 41/64 native=39 signed=+4.350 cells=[9, 16, 0, 16] quartets=0
+18_mlp fresh 3/16 native=4 signed=-2.906 both=0
+18_mlp goal 16/32 native=0 signed=+2.289 cells=[0, 8, 0, 8] quartets=0
+18_mlp since 16/32 native=0 signed=+0.793 cells=[0, 8, 0, 8] quartets=0
+18_mlp if 16/32 native=0 signed=+0.496 cells=[0, 8, 0, 8] quartets=0
+18_mlp colors 24/24 native=0 signed=+3.124
+16_mlp copy 10/16 native=9 signed=+2.422 both=2
+16_mlp side 1/16 native=1 signed=-3.953 both=0
+16_mlp move 42/64 native=34 signed=+3.795 cells=[10, 15, 1, 16] quartets=0
+16_mlp fresh 4/16 native=4 signed=-3.031 both=1
+16_mlp goal 16/32 native=0 signed=+2.289 cells=[0, 8, 0, 8] quartets=0
+16_mlp since 16/32 native=0 signed=+0.855 cells=[0, 8, 0, 8] quartets=0
+16_mlp if 16/32 native=0 signed=+0.559 cells=[0, 8, 0, 8] quartets=0
+16_mlp colors 24/24 native=0 signed=+3.438
+backpatch clean 45/64 native=0 signed=+1.840 cells=[14, 15, 0, 16] quartets=0
+backpatch 4_same 40/64 native=1 signed=+1.285 cells=[15, 9, 0, 16] quartets=0
+backpatch 4_goal_swap 39/64 native=0 signed=+0.518 cells=[15, 8, 0, 16] quartets=0
+backpatch 4_random 32/64 native=0 signed=+0.479 cells=[11, 4, 3, 14] quartets=1
+backpatch 4_goal 45/64 native=0 signed=+1.871 cells=[14, 15, 0, 16] quartets=0
+backpatch 4_reverse 45/64 native=0 signed=+1.902 cells=[14, 15, 0, 16] quartets=0
+backpatch 4_noise 45/64 native=0 signed=+1.830 cells=[14, 15, 0, 16] quartets=0
+backpatch 6_same 39/64 native=14 signed=+1.035 cells=[15, 8, 0, 16] quartets=0
+backpatch 6_goal_swap 40/64 native=16 signed=+0.936 cells=[15, 9, 0, 16] quartets=0
+backpatch 6_random 40/64 native=3 signed=+0.996 cells=[12, 10, 4, 14] quartets=3
+backpatch 6_goal 45/64 native=0 signed=+1.734 cells=[14, 15, 0, 16] quartets=0
+backpatch 6_reverse 45/64 native=0 signed=+1.984 cells=[14, 15, 0, 16] quartets=0
+backpatch 6_noise 45/64 native=0 signed=+1.883 cells=[14, 15, 0, 16] quartets=0
+backpatch 8_same 38/64 native=14 signed=+1.346 cells=[12, 10, 0, 16] quartets=0
+backpatch 8_goal_swap 37/64 native=7 signed=+1.707 cells=[11, 10, 0, 16] quartets=0
+backpatch 8_random 32/64 native=1 signed=+0.306 cells=[10, 5, 6, 11] quartets=0
+backpatch 8_goal 45/64 native=0 signed=+1.822 cells=[14, 15, 0, 16] quartets=0
+backpatch 8_reverse 45/64 native=0 signed=+1.928 cells=[14, 15, 0, 16] quartets=0
+backpatch 8_noise 45/64 native=0 signed=+1.885 cells=[14, 15, 0, 16] quartets=0
