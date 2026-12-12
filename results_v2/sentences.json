@@ -1,0 +1,1154 @@
+[
+  [
+    "fit",
+    "cow",
+    0,
+    "The cow is on my left."
+  ],
+  [
+    "fit",
+    "cow",
+    1,
+    "The cow is on my right."
+  ],
+  [
+    "fit",
+    "tree",
+    0,
+    "The tree is on my left."
+  ],
+  [
+    "fit",
+    "tree",
+    1,
+    "The tree is on my right."
+  ],
+  [
+    "fit",
+    "bicycle",
+    0,
+    "The bicycle is on my left."
+  ],
+  [
+    "fit",
+    "bicycle",
+    1,
+    "The bicycle is on my right."
+  ],
+  [
+    "fit",
+    "house",
+    0,
+    "The house is on my left."
+  ],
+  [
+    "fit",
+    "house",
+    1,
+    "The house is on my right."
+  ],
+  [
+    "fit",
+    "boat",
+    0,
+    "The boat is on my left."
+  ],
+  [
+    "fit",
+    "boat",
+    1,
+    "The boat is on my right."
+  ],
+  [
+    "fit",
+    "tower",
+    0,
+    "The tower is on my left."
+  ],
+  [
+    "fit",
+    "tower",
+    1,
+    "The tower is on my right."
+  ],
+  [
+    "fit",
+    "bench",
+    0,
+    "The bench is on my left."
+  ],
+  [
+    "fit",
+    "bench",
+    1,
+    "The bench is on my right."
+  ],
+  [
+    "fit",
+    "car",
+    0,
+    "The car is on my left."
+  ],
+  [
+    "fit",
+    "car",
+    1,
+    "The car is on my right."
+  ],
+  [
+    "explicit",
+    "dog",
+    0,
+    "The dog is on my left."
+  ],
+  [
+    "explicit",
+    "dog",
+    1,
+    "The dog is on my right."
+  ],
+  [
+    "explicit",
+    "horse",
+    0,
+    "The horse is on my left."
+  ],
+  [
+    "explicit",
+    "horse",
+    1,
+    "The horse is on my right."
+  ],
+  [
+    "explicit",
+    "windmill",
+    0,
+    "The windmill is on my left."
+  ],
+  [
+    "explicit",
+    "windmill",
+    1,
+    "The windmill is on my right."
+  ],
+  [
+    "explicit",
+    "bridge",
+    0,
+    "The bridge is on my left."
+  ],
+  [
+    "explicit",
+    "bridge",
+    1,
+    "The bridge is on my right."
+  ],
+  [
+    "explicit",
+    "lamp",
+    0,
+    "The lamp is on my left."
+  ],
+  [
+    "explicit",
+    "lamp",
+    1,
+    "The lamp is on my right."
+  ],
+  [
+    "explicit",
+    "bus",
+    0,
+    "The bus is on my left."
+  ],
+  [
+    "explicit",
+    "bus",
+    1,
+    "The bus is on my right."
+  ],
+  [
+    "explicit",
+    "barn",
+    0,
+    "The barn is on my left."
+  ],
+  [
+    "explicit",
+    "barn",
+    1,
+    "The barn is on my right."
+  ],
+  [
+    "explicit",
+    "rock",
+    0,
+    "The rock is on my left."
+  ],
+  [
+    "explicit",
+    "rock",
+    1,
+    "The rock is on my right."
+  ],
+  [
+    "side",
+    "dog",
+    0,
+    "The dog is on my left side."
+  ],
+  [
+    "side",
+    "dog",
+    1,
+    "The dog is on my right side."
+  ],
+  [
+    "side",
+    "horse",
+    0,
+    "The horse is on my left side."
+  ],
+  [
+    "side",
+    "horse",
+    1,
+    "The horse is on my right side."
+  ],
+  [
+    "side",
+    "windmill",
+    0,
+    "The windmill is on my left side."
+  ],
+  [
+    "side",
+    "windmill",
+    1,
+    "The windmill is on my right side."
+  ],
+  [
+    "side",
+    "bridge",
+    0,
+    "The bridge is on my left side."
+  ],
+  [
+    "side",
+    "bridge",
+    1,
+    "The bridge is on my right side."
+  ],
+  [
+    "side",
+    "lamp",
+    0,
+    "The lamp is on my left side."
+  ],
+  [
+    "side",
+    "lamp",
+    1,
+    "The lamp is on my right side."
+  ],
+  [
+    "side",
+    "bus",
+    0,
+    "The bus is on my left side."
+  ],
+  [
+    "side",
+    "bus",
+    1,
+    "The bus is on my right side."
+  ],
+  [
+    "side",
+    "barn",
+    0,
+    "The barn is on my left side."
+  ],
+  [
+    "side",
+    "barn",
+    1,
+    "The barn is on my right side."
+  ],
+  [
+    "side",
+    "rock",
+    0,
+    "The rock is on my left side."
+  ],
+  [
+    "side",
+    "rock",
+    1,
+    "The rock is on my right side."
+  ],
+  [
+    "clock",
+    "dog",
+    0,
+    "The dog is at 9 o'clock."
+  ],
+  [
+    "clock",
+    "dog",
+    1,
+    "The dog is at 3 o'clock."
+  ],
+  [
+    "clock",
+    "horse",
+    0,
+    "The horse is at 9 o'clock."
+  ],
+  [
+    "clock",
+    "horse",
+    1,
+    "The horse is at 3 o'clock."
+  ],
+  [
+    "clock",
+    "windmill",
+    0,
+    "The windmill is at 9 o'clock."
+  ],
+  [
+    "clock",
+    "windmill",
+    1,
+    "The windmill is at 3 o'clock."
+  ],
+  [
+    "clock",
+    "bridge",
+    0,
+    "The bridge is at 9 o'clock."
+  ],
+  [
+    "clock",
+    "bridge",
+    1,
+    "The bridge is at 3 o'clock."
+  ],
+  [
+    "clock",
+    "lamp",
+    0,
+    "The lamp is at 9 o'clock."
+  ],
+  [
+    "clock",
+    "lamp",
+    1,
+    "The lamp is at 3 o'clock."
+  ],
+  [
+    "clock",
+    "bus",
+    0,
+    "The bus is at 9 o'clock."
+  ],
+  [
+    "clock",
+    "bus",
+    1,
+    "The bus is at 3 o'clock."
+  ],
+  [
+    "clock",
+    "barn",
+    0,
+    "The barn is at 9 o'clock."
+  ],
+  [
+    "clock",
+    "barn",
+    1,
+    "The barn is at 3 o'clock."
+  ],
+  [
+    "clock",
+    "rock",
+    0,
+    "The rock is at 9 o'clock."
+  ],
+  [
+    "clock",
+    "rock",
+    1,
+    "The rock is at 3 o'clock."
+  ],
+  [
+    "clock_words",
+    "dog",
+    0,
+    "The dog is at nine o'clock."
+  ],
+  [
+    "clock_words",
+    "dog",
+    1,
+    "The dog is at three o'clock."
+  ],
+  [
+    "clock_words",
+    "horse",
+    0,
+    "The horse is at nine o'clock."
+  ],
+  [
+    "clock_words",
+    "horse",
+    1,
+    "The horse is at three o'clock."
+  ],
+  [
+    "clock_words",
+    "windmill",
+    0,
+    "The windmill is at nine o'clock."
+  ],
+  [
+    "clock_words",
+    "windmill",
+    1,
+    "The windmill is at three o'clock."
+  ],
+  [
+    "clock_words",
+    "bridge",
+    0,
+    "The bridge is at nine o'clock."
+  ],
+  [
+    "clock_words",
+    "bridge",
+    1,
+    "The bridge is at three o'clock."
+  ],
+  [
+    "clock_words",
+    "lamp",
+    0,
+    "The lamp is at nine o'clock."
+  ],
+  [
+    "clock_words",
+    "lamp",
+    1,
+    "The lamp is at three o'clock."
+  ],
+  [
+    "clock_words",
+    "bus",
+    0,
+    "The bus is at nine o'clock."
+  ],
+  [
+    "clock_words",
+    "bus",
+    1,
+    "The bus is at three o'clock."
+  ],
+  [
+    "clock_words",
+    "barn",
+    0,
+    "The barn is at nine o'clock."
+  ],
+  [
+    "clock_words",
+    "barn",
+    1,
+    "The barn is at three o'clock."
+  ],
+  [
+    "clock_words",
+    "rock",
+    0,
+    "The rock is at nine o'clock."
+  ],
+  [
+    "clock_words",
+    "rock",
+    1,
+    "The rock is at three o'clock."
+  ],
+  [
+    "port",
+    "dog",
+    0,
+    "I face the bow. The dog is on the port side."
+  ],
+  [
+    "port",
+    "dog",
+    1,
+    "I face the bow. The dog is on the starboard side."
+  ],
+  [
+    "port",
+    "horse",
+    0,
+    "I face the bow. The horse is on the port side."
+  ],
+  [
+    "port",
+    "horse",
+    1,
+    "I face the bow. The horse is on the starboard side."
+  ],
+  [
+    "port",
+    "windmill",
+    0,
+    "I face the bow. The windmill is on the port side."
+  ],
+  [
+    "port",
+    "windmill",
+    1,
+    "I face the bow. The windmill is on the starboard side."
+  ],
+  [
+    "port",
+    "bridge",
+    0,
+    "I face the bow. The bridge is on the port side."
+  ],
+  [
+    "port",
+    "bridge",
+    1,
+    "I face the bow. The bridge is on the starboard side."
+  ],
+  [
+    "port",
+    "lamp",
+    0,
+    "I face the bow. The lamp is on the port side."
+  ],
+  [
+    "port",
+    "lamp",
+    1,
+    "I face the bow. The lamp is on the starboard side."
+  ],
+  [
+    "port",
+    "bus",
+    0,
+    "I face the bow. The bus is on the port side."
+  ],
+  [
+    "port",
+    "bus",
+    1,
+    "I face the bow. The bus is on the starboard side."
+  ],
+  [
+    "port",
+    "barn",
+    0,
+    "I face the bow. The barn is on the port side."
+  ],
+  [
+    "port",
+    "barn",
+    1,
+    "I face the bow. The barn is on the starboard side."
+  ],
+  [
+    "port",
+    "rock",
+    0,
+    "I face the bow. The rock is on the port side."
+  ],
+  [
+    "port",
+    "rock",
+    1,
+    "I face the bow. The rock is on the starboard side."
+  ],
+  [
+    "rotation",
+    "dog",
+    0,
+    "To face the dog, I turn 90 degrees counterclockwise."
+  ],
+  [
+    "rotation",
+    "dog",
+    1,
+    "To face the dog, I turn 90 degrees clockwise."
+  ],
+  [
+    "rotation",
+    "horse",
+    0,
+    "To face the horse, I turn 90 degrees counterclockwise."
+  ],
+  [
+    "rotation",
+    "horse",
+    1,
+    "To face the horse, I turn 90 degrees clockwise."
+  ],
+  [
+    "rotation",
+    "windmill",
+    0,
+    "To face the windmill, I turn 90 degrees counterclockwise."
+  ],
+  [
+    "rotation",
+    "windmill",
+    1,
+    "To face the windmill, I turn 90 degrees clockwise."
+  ],
+  [
+    "rotation",
+    "bridge",
+    0,
+    "To face the bridge, I turn 90 degrees counterclockwise."
+  ],
+  [
+    "rotation",
+    "bridge",
+    1,
+    "To face the bridge, I turn 90 degrees clockwise."
+  ],
+  [
+    "rotation",
+    "lamp",
+    0,
+    "To face the lamp, I turn 90 degrees counterclockwise."
+  ],
+  [
+    "rotation",
+    "lamp",
+    1,
+    "To face the lamp, I turn 90 degrees clockwise."
+  ],
+  [
+    "rotation",
+    "bus",
+    0,
+    "To face the bus, I turn 90 degrees counterclockwise."
+  ],
+  [
+    "rotation",
+    "bus",
+    1,
+    "To face the bus, I turn 90 degrees clockwise."
+  ],
+  [
+    "rotation",
+    "barn",
+    0,
+    "To face the barn, I turn 90 degrees counterclockwise."
+  ],
+  [
+    "rotation",
+    "barn",
+    1,
+    "To face the barn, I turn 90 degrees clockwise."
+  ],
+  [
+    "rotation",
+    "rock",
+    0,
+    "To face the rock, I turn 90 degrees counterclockwise."
+  ],
+  [
+    "rotation",
+    "rock",
+    1,
+    "To face the rock, I turn 90 degrees clockwise."
+  ],
+  [
+    "north",
+    "dog",
+    0,
+    "I am facing north. The dog is due west of me."
+  ],
+  [
+    "north",
+    "dog",
+    1,
+    "I am facing north. The dog is due east of me."
+  ],
+  [
+    "north",
+    "horse",
+    0,
+    "I am facing north. The horse is due west of me."
+  ],
+  [
+    "north",
+    "horse",
+    1,
+    "I am facing north. The horse is due east of me."
+  ],
+  [
+    "north",
+    "windmill",
+    0,
+    "I am facing north. The windmill is due west of me."
+  ],
+  [
+    "north",
+    "windmill",
+    1,
+    "I am facing north. The windmill is due east of me."
+  ],
+  [
+    "north",
+    "bridge",
+    0,
+    "I am facing north. The bridge is due west of me."
+  ],
+  [
+    "north",
+    "bridge",
+    1,
+    "I am facing north. The bridge is due east of me."
+  ],
+  [
+    "north",
+    "lamp",
+    0,
+    "I am facing north. The lamp is due west of me."
+  ],
+  [
+    "north",
+    "lamp",
+    1,
+    "I am facing north. The lamp is due east of me."
+  ],
+  [
+    "north",
+    "bus",
+    0,
+    "I am facing north. The bus is due west of me."
+  ],
+  [
+    "north",
+    "bus",
+    1,
+    "I am facing north. The bus is due east of me."
+  ],
+  [
+    "north",
+    "barn",
+    0,
+    "I am facing north. The barn is due west of me."
+  ],
+  [
+    "north",
+    "barn",
+    1,
+    "I am facing north. The barn is due east of me."
+  ],
+  [
+    "north",
+    "rock",
+    0,
+    "I am facing north. The rock is due west of me."
+  ],
+  [
+    "north",
+    "rock",
+    1,
+    "I am facing north. The rock is due east of me."
+  ],
+  [
+    "south",
+    "dog",
+    0,
+    "I am facing south. The dog is due east of me."
+  ],
+  [
+    "south",
+    "dog",
+    1,
+    "I am facing south. The dog is due west of me."
+  ],
+  [
+    "south",
+    "horse",
+    0,
+    "I am facing south. The horse is due east of me."
+  ],
+  [
+    "south",
+    "horse",
+    1,
+    "I am facing south. The horse is due west of me."
+  ],
+  [
+    "south",
+    "windmill",
+    0,
+    "I am facing south. The windmill is due east of me."
+  ],
+  [
+    "south",
+    "windmill",
+    1,
+    "I am facing south. The windmill is due west of me."
+  ],
+  [
+    "south",
+    "bridge",
+    0,
+    "I am facing south. The bridge is due east of me."
+  ],
+  [
+    "south",
+    "bridge",
+    1,
+    "I am facing south. The bridge is due west of me."
+  ],
+  [
+    "south",
+    "lamp",
+    0,
+    "I am facing south. The lamp is due east of me."
+  ],
+  [
+    "south",
+    "lamp",
+    1,
+    "I am facing south. The lamp is due west of me."
+  ],
+  [
+    "south",
+    "bus",
+    0,
+    "I am facing south. The bus is due east of me."
+  ],
+  [
+    "south",
+    "bus",
+    1,
+    "I am facing south. The bus is due west of me."
+  ],
+  [
+    "south",
+    "barn",
+    0,
+    "I am facing south. The barn is due east of me."
+  ],
+  [
+    "south",
+    "barn",
+    1,
+    "I am facing south. The barn is due west of me."
+  ],
+  [
+    "south",
+    "rock",
+    0,
+    "I am facing south. The rock is due east of me."
+  ],
+  [
+    "south",
+    "rock",
+    1,
+    "I am facing south. The rock is due west of me."
+  ],
+  [
+    "east",
+    "dog",
+    0,
+    "I am facing east. The dog is due north of me."
+  ],
+  [
+    "east",
+    "dog",
+    1,
+    "I am facing east. The dog is due south of me."
+  ],
+  [
+    "east",
+    "horse",
+    0,
+    "I am facing east. The horse is due north of me."
+  ],
+  [
+    "east",
+    "horse",
+    1,
+    "I am facing east. The horse is due south of me."
+  ],
+  [
+    "east",
+    "windmill",
+    0,
+    "I am facing east. The windmill is due north of me."
+  ],
+  [
+    "east",
+    "windmill",
+    1,
+    "I am facing east. The windmill is due south of me."
+  ],
+  [
+    "east",
+    "bridge",
+    0,
+    "I am facing east. The bridge is due north of me."
+  ],
+  [
+    "east",
+    "bridge",
+    1,
+    "I am facing east. The bridge is due south of me."
+  ],
+  [
+    "east",
+    "lamp",
+    0,
+    "I am facing east. The lamp is due north of me."
+  ],
+  [
+    "east",
+    "lamp",
+    1,
+    "I am facing east. The lamp is due south of me."
+  ],
+  [
+    "east",
+    "bus",
+    0,
+    "I am facing east. The bus is due north of me."
+  ],
+  [
+    "east",
+    "bus",
+    1,
+    "I am facing east. The bus is due south of me."
+  ],
+  [
+    "east",
+    "barn",
+    0,
+    "I am facing east. The barn is due north of me."
+  ],
+  [
+    "east",
+    "barn",
+    1,
+    "I am facing east. The barn is due south of me."
+  ],
+  [
+    "east",
+    "rock",
+    0,
+    "I am facing east. The rock is due north of me."
+  ],
+  [
+    "east",
+    "rock",
+    1,
+    "I am facing east. The rock is due south of me."
+  ],
+  [
+    "west",
+    "dog",
+    0,
+    "I am facing west. The dog is due south of me."
+  ],
+  [
+    "west",
+    "dog",
+    1,
+    "I am facing west. The dog is due north of me."
+  ],
+  [
+    "west",
+    "horse",
+    0,
+    "I am facing west. The horse is due south of me."
+  ],
+  [
+    "west",
+    "horse",
+    1,
+    "I am facing west. The horse is due north of me."
+  ],
+  [
+    "west",
+    "windmill",
+    0,
+    "I am facing west. The windmill is due south of me."
+  ],
+  [
+    "west",
+    "windmill",
+    1,
+    "I am facing west. The windmill is due north of me."
+  ],
+  [
+    "west",
+    "bridge",
+    0,
+    "I am facing west. The bridge is due south of me."
+  ],
+  [
+    "west",
+    "bridge",
+    1,
+    "I am facing west. The bridge is due north of me."
+  ],
+  [
+    "west",
+    "lamp",
+    0,
+    "I am facing west. The lamp is due south of me."
+  ],
+  [
+    "west",
+    "lamp",
+    1,
+    "I am facing west. The lamp is due north of me."
+  ],
+  [
+    "west",
+    "bus",
+    0,
+    "I am facing west. The bus is due south of me."
+  ],
+  [
+    "west",
+    "bus",
+    1,
+    "I am facing west. The bus is due north of me."
+  ],
+  [
+    "west",
+    "barn",
+    0,
+    "I am facing west. The barn is due south of me."
+  ],
+  [
+    "west",
+    "barn",
+    1,
+    "I am facing west. The barn is due north of me."
+  ],
+  [
+    "west",
+    "rock",
+    0,
+    "I am facing west. The rock is due south of me."
+  ],
+  [
+    "west",
+    "rock",
+    1,
+    "I am facing west. The rock is due north of me."
+  ],
+  [
+    "number",
+    "dog",
+    0,
+    "The dog has the number 9."
+  ],
+  [
+    "number",
+    "dog",
+    1,
+    "The dog has the number 3."
+  ],
+  [
+    "number",
+    "horse",
+    0,
+    "The horse has the number 9."
+  ],
+  [
+    "number",
+    "horse",
+    1,
+    "The horse has the number 3."
+  ],
+  [
+    "number",
+    "windmill",
+    0,
+    "The windmill has the number 9."
+  ],
+  [
+    "number",
+    "windmill",
+    1,
+    "The windmill has the number 3."
+  ],
+  [
+    "number",
+    "bridge",
+    0,
+    "The bridge has the number 9."
+  ],
+  [
+    "number",
+    "bridge",
+    1,
+    "The bridge has the number 3."
+  ],
+  [
+    "number",
+    "lamp",
+    0,
+    "The lamp has the number 9."
+  ],
+  [
+    "number",
+    "lamp",
+    1,
+    "The lamp has the number 3."
+  ],
+  [
+    "number",
+    "bus",
+    0,
+    "The bus has the number 9."
+  ],
+  [
+    "number",
+    "bus",
+    1,
+    "The bus has the number 3."
+  ],
+  [
+    "number",
+    "barn",
+    0,
+    "The barn has the number 9."
+  ],
+  [
+    "number",
+    "barn",
+    1,
+    "The barn has the number 3."
+  ],
+  [
+    "number",
+    "rock",
+    0,
+    "The rock has the number 9."
+  ],
+  [
+    "number",
+    "rock",
+    1,
+    "The rock has the number 3."
+  ]
+]

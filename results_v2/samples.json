@@ -1,0 +1,82 @@
+[
+  {
+    "form": "literal",
+    "prompt": "The cow is to my left. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "right<|im_end|>"
+  },
+  {
+    "form": "literal",
+    "prompt": "The cow is to my right. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "right<|im_end|>"
+  },
+  {
+    "form": "side",
+    "prompt": "The cow is on my left side. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "right<|im_end|>"
+  },
+  {
+    "form": "side",
+    "prompt": "The cow is on my right side. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "right<|im_end|>"
+  },
+  {
+    "form": "clock",
+    "prompt": "On a clock face with 12 straight ahead, the cow is at 9. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "To face the cow, which is at **9** on"
+  },
+  {
+    "form": "clock",
+    "prompt": "On a clock face with 12 straight ahead, the cow is at 3. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "To face the **cow**, which is at **3**"
+  },
+  {
+    "form": "port",
+    "prompt": "I face the bow. The cow is on the port side. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "Right.<|im_end|>"
+  },
+  {
+    "form": "port",
+    "prompt": "I face the bow. The cow is on the starboard side. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "Right.<|im_end|>"
+  },
+  {
+    "form": "rotation",
+    "prompt": "To face the cow, I turn 90 degrees counterclockwise. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "To face the cow, you turn **left**. \n\n"
+  },
+  {
+    "form": "rotation",
+    "prompt": "To face the cow, I turn 90 degrees clockwise. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "To face the cow, you turn **left**. \n\n"
+  },
+  {
+    "form": "north",
+    "prompt": "I am facing north. The cow is due west of me. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "**Right**<|im_end|>"
+  },
+  {
+    "form": "north",
+    "prompt": "I am facing north. The cow is due east of me. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "**Right**<|im_end|>"
+  },
+  {
+    "form": "south",
+    "prompt": "I am facing south. The cow is due east of me. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "**Right**.<|im_end|>"
+  },
+  {
+    "form": "south",
+    "prompt": "I am facing south. The cow is due west of me. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "**Right**.<|im_end|>"
+  },
+  {
+    "form": "compass",
+    "prompt": "I am facing north. The cow is due west of me. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "**Right**<|im_end|>"
+  },
+  {
+    "form": "compass",
+    "prompt": "I am facing north. The cow is due east of me. Which way must I turn to face the cow? Answer left or right. One word only.",
+    "reply": "**Right**<|im_end|>"
+  }
+]

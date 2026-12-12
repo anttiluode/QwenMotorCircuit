@@ -1,0 +1,178 @@
+Geometry | positive pairs out of 8 | zero-based post-block residuals
+block explicit side clock words port rotation north south east west number NS-both EW-both
+  0   8 8 8 8 0 0 6 4 8 0 8 3 0
+  1   8 8 8 2 8 0 0 8 1 6 8 0 1
+  2   8 8 7 0 8 8 0 8 2 6 8 0 1
+  3   8 8 8 1 8 8 0 8 8 0 7 0 0
+  4   8 8 8 1 8 2 0 8 8 0 8 0 0
+  5   8 8 6 5 8 8 0 8 3 0 8 0 0
+  6   8 8 0 2 5 4 8 0 1 5 4 0 0
+  7   8 8 2 7 0 4 0 4 3 4 3 0 0
+  8   8 8 7 6 0 1 6 0 8 0 8 0 0
+  9   8 8 6 2 0 1 4 4 4 3 5 0 0
+ 10   8 8 3 0 0 8 8 0 0 7 7 0 0
+ 11   8 8 3 0 0 5 7 1 0 8 4 0 0
+ 12   8 8 2 0 0 3 7 2 0 8 3 1 0
+ 13   8 8 1 0 0 7 6 2 0 8 0 0 0
+ 14   8 8 1 0 3 8 8 1 0 8 0 1 0
+ 15   8 8 1 0 3 6 6 3 2 5 1 2 0
+ 16   8 8 1 0 3 6 6 2 3 5 2 1 0
+ 17   8 8 1 0 2 4 4 4 3 5 2 1 0
+ 18   8 8 1 0 3 2 3 6 4 4 3 1 0
+ 19   8 8 1 0 3 0 5 5 5 5 3 3 2
+ 20   8 8 1 0 3 0 3 6 5 5 5 1 2
+ 21   8 8 1 0 4 0 5 5 5 4 4 2 1
+ 22   8 8 1 0 3 0 3 6 5 5 4 1 2
+ 23   8 8 1 0 3 0 4 5 5 4 4 1 1
+ 24   8 8 1 0 2 0 2 6 5 5 4 0 2
+ 25   8 8 1 0 3 1 2 5 6 4 4 0 2
+ 26   8 8 1 0 3 1 4 6 5 4 3 2 1
+ 27   8 8 0 1 1 0 8 0 6 3 3 0 1
+P37 heads | north/south both, east/west both
+L18H12 1 1
+L17H6 1 0
+L15H8 0 2
+L10H6 0 0
+L24H2 1 0
+L14H4 0 0
+L16H5 1 0
+L19H6 0 2
+Greedy chat samples
+literal 'right<|im_end|>'
+literal 'right<|im_end|>'
+side 'right<|im_end|>'
+side 'right<|im_end|>'
+clock 'To face the cow, which is at **9** on'
+clock 'To face the **cow**, which is at **3**'
+port 'Right.<|im_end|>'
+port 'Right.<|im_end|>'
+rotation 'To face the cow, you turn **left**. \n\n'
+rotation 'To face the cow, you turn **left**. \n\n'
+north '**Right**<|im_end|>'
+north '**Right**<|im_end|>'
+south '**Right**.<|im_end|>'
+south '**Right**.<|im_end|>'
+compass '**Right**<|im_end|>'
+compass '**Right**<|im_end|>'
+Behavior | order-averaged variant logits | native averaged over orders
+task/format/code  exact-L-first-shift shift positive raw centered native
+literal/chat/direct          +1.41 +2.19 5/8 50.0% 68.8% 40.6%
+literal/chat/AB              +2.58 -0.70 2/8 50.0% 43.8% 21.9%
+literal/chat/BA              +8.02 +4.48 8/8 50.0% 75.0% 25.0%
+literal/chat/colors          +1.49 +2.31 8/8 50.0% 93.8% 0.0%
+literal/chat/reverse         +0.72 +1.02 7/8 50.0% 81.2% 0.0%
+literal/two/direct           +0.81 +0.34 8/8 50.0% 68.8% 0.0%
+literal/two/AB               +0.08 +0.13 6/8 50.0% 50.0% 0.0%
+literal/two/BA               +0.14 +0.18 8/8 50.0% 50.0% 0.0%
+literal/two/colors           +0.45 +0.37 8/8 50.0% 50.0% 0.0%
+literal/two/reverse          +0.27 +0.15 6/8 50.0% 50.0% 0.0%
+literal/completion/direct    -0.88 -1.05 0/8 50.0% 6.2% 25.0%
+literal/completion/AB        -0.09 -0.03 3/8 50.0% 56.2% 0.0%
+literal/completion/BA        -0.18 -0.02 2/8 50.0% 43.8% 0.0%
+literal/completion/colors    -0.33 -0.12 1/8 50.0% 37.5% 0.0%
+literal/completion/reverse   +0.00 +0.12 7/8 50.0% 62.5% 0.0%
+side/chat/direct             +8.16 +6.05 8/8 68.8% 81.2% 71.9%
+side/chat/AB                 +2.48 +0.38 5/8 50.0% 56.2% 25.0%
+side/chat/BA                 +8.58 +3.97 8/8 50.0% 81.2% 31.2%
+side/chat/colors             +2.61 +2.54 8/8 50.0% 87.5% 0.0%
+side/chat/reverse            +1.91 +1.63 8/8 50.0% 81.2% 0.0%
+side/two/direct              +0.20 -0.03 3/8 50.0% 43.8% 0.0%
+side/two/AB                  +0.36 +0.17 6/8 50.0% 50.0% 0.0%
+side/two/BA                  -0.03 -0.11 2/8 50.0% 50.0% 0.0%
+side/two/colors              +0.25 +0.20 7/8 50.0% 50.0% 0.0%
+side/two/reverse             +0.30 +0.25 7/8 50.0% 50.0% 0.0%
+side/completion/direct       -1.25 -1.59 0/8 25.0% 0.0% 21.9%
+side/completion/AB           -0.13 -0.00 4/8 50.0% 56.2% 0.0%
+side/completion/BA           -0.16 -0.14 1/8 50.0% 50.0% 0.0%
+side/completion/colors       -0.08 -0.05 2/8 56.2% 43.8% 0.0%
+side/completion/reverse      -0.16 -0.03 2/8 43.8% 50.0% 0.0%
+clock/chat/direct            -0.86 -1.35 0/8 50.0% 43.8% 3.1%
+clock/chat/AB                -0.34 -0.58 1/8 43.8% 43.8% 0.0%
+clock/chat/BA                -0.22 +0.02 5/8 50.0% 50.0% 0.0%
+clock/chat/colors            +0.09 -0.19 1/8 50.0% 43.8% 0.0%
+clock/chat/reverse           +0.02 -0.22 1/8 50.0% 37.5% 0.0%
+clock/two/direct             -0.12 -0.31 0/8 50.0% 12.5% 0.0%
+clock/two/AB                 -0.01 -0.04 2/8 50.0% 50.0% 0.0%
+clock/two/BA                 +0.02 +0.01 4/8 50.0% 50.0% 0.0%
+clock/two/colors             +0.03 -0.02 4/8 50.0% 50.0% 0.0%
+clock/two/reverse            -0.05 +0.04 4/8 50.0% 56.2% 0.0%
+clock/completion/direct      -0.01 +0.05 6/8 50.0% 56.2% 6.2%
+clock/completion/AB          +0.09 +0.08 7/8 50.0% 56.2% 0.0%
+clock/completion/BA          -0.05 -0.05 1/8 50.0% 43.8% 0.0%
+clock/completion/colors      -0.02 -0.03 2/8 50.0% 50.0% 0.0%
+clock/completion/reverse     +0.05 +0.07 8/8 50.0% 56.2% 0.0%
+port/chat/direct             +0.95 -0.01 3/8 50.0% 56.2% 50.0%
+port/chat/AB                 -1.58 -0.41 4/8 50.0% 43.8% 15.6%
+port/chat/BA                 -0.50 +0.34 5/8 50.0% 62.5% 25.0%
+port/chat/colors             +0.15 +0.35 7/8 50.0% 62.5% 0.0%
+port/chat/reverse            +0.11 -0.24 2/8 50.0% 43.8% 0.0%
+port/two/direct              -0.07 +0.13 7/8 50.0% 62.5% 0.0%
+port/two/AB                  +0.12 +0.24 7/8 50.0% 56.2% 0.0%
+port/two/BA                  -0.17 -0.32 0/8 50.0% 50.0% 0.0%
+port/two/colors              -0.57 -0.44 0/8 31.2% 50.0% 0.0%
+port/two/reverse             +0.36 +0.39 8/8 50.0% 62.5% 0.0%
+port/completion/direct       +0.04 +0.15 8/8 50.0% 56.2% 50.0%
+port/completion/AB           -0.01 -0.14 1/8 50.0% 25.0% 0.0%
+port/completion/BA           +0.09 +0.14 7/8 50.0% 75.0% 0.0%
+port/completion/colors       -0.24 -0.34 0/8 43.8% 18.8% 0.0%
+port/completion/reverse      +0.23 +0.35 8/8 50.0% 100.0% 0.0%
+rotation/chat/direct         -0.73 +1.35 6/8 50.0% 75.0% 46.9%
+rotation/chat/AB             -0.94 -0.36 2/8 50.0% 43.8% 3.1%
+rotation/chat/BA             +3.05 +2.24 8/8 50.0% 93.8% 6.2%
+rotation/chat/colors         -0.32 +0.89 8/8 50.0% 93.8% 0.0%
+rotation/chat/reverse        -0.84 -0.26 3/8 50.0% 50.0% 0.0%
+rotation/two/direct          -0.09 -0.21 1/8 50.0% 50.0% 0.0%
+rotation/two/AB              -0.53 -0.28 0/8 50.0% 50.0% 0.0%
+rotation/two/BA              +0.02 +0.20 6/8 50.0% 50.0% 0.0%
+rotation/two/colors          -0.26 -0.28 0/8 43.8% 50.0% 0.0%
+rotation/two/reverse         -0.21 +0.08 5/8 56.2% 50.0% 0.0%
+rotation/completion/direct   -0.32 -0.35 0/8 50.0% 18.8% 0.0%
+rotation/completion/AB       -0.73 -0.72 0/8 50.0% 0.0% 0.0%
+rotation/completion/BA       +0.56 +0.66 8/8 50.0% 100.0% 0.0%
+rotation/completion/colors   +0.02 -0.03 3/8 50.0% 50.0% 0.0%
+rotation/completion/reverse  -0.12 +0.05 5/8 50.0% 56.2% 0.0%
+north/chat/direct            -0.38 +0.39 8/8 50.0% 62.5% 9.4%
+north/chat/AB                -1.47 -1.25 0/8 50.0% 37.5% 0.0%
+north/chat/BA                -0.39 +0.49 7/8 50.0% 62.5% 0.0%
+north/chat/colors            -0.11 +0.17 7/8 50.0% 56.2% 0.0%
+north/chat/reverse           -0.37 -0.16 2/8 50.0% 43.8% 0.0%
+north/two/direct             -0.09 -0.23 0/8 50.0% 31.2% 0.0%
+north/two/AB                 -0.16 -0.16 0/8 50.0% 50.0% 0.0%
+north/two/BA                 +0.12 +0.08 7/8 50.0% 50.0% 0.0%
+north/two/colors             -0.04 -0.06 4/8 50.0% 50.0% 0.0%
+north/two/reverse            -0.10 +0.07 5/8 50.0% 62.5% 0.0%
+north/completion/direct      +0.20 +0.14 7/8 50.0% 68.8% 9.4%
+north/completion/AB          +0.09 +0.09 8/8 50.0% 56.2% 0.0%
+north/completion/BA          -0.14 -0.12 0/8 50.0% 43.8% 0.0%
+north/completion/colors      +0.06 +0.02 4/8 50.0% 50.0% 0.0%
+north/completion/reverse     -0.06 +0.02 6/8 50.0% 50.0% 0.0%
+south/chat/direct            +0.28 -0.51 1/8 50.0% 31.2% 3.1%
+south/chat/AB                +1.09 +0.51 7/8 50.0% 56.2% 0.0%
+south/chat/BA                +0.72 -0.08 3/8 50.0% 50.0% 0.0%
+south/chat/colors            +0.10 +0.01 4/8 50.0% 50.0% 0.0%
+south/chat/reverse           +0.15 +0.10 7/8 50.0% 50.0% 0.0%
+south/two/direct             +0.19 +0.31 8/8 50.0% 75.0% 0.0%
+south/two/AB                 +0.12 +0.13 6/8 50.0% 50.0% 0.0%
+south/two/BA                 -0.20 -0.12 0/8 50.0% 50.0% 0.0%
+south/two/colors             +0.09 +0.06 7/8 50.0% 50.0% 0.0%
+south/two/reverse            +0.09 +0.01 4/8 50.0% 50.0% 0.0%
+south/completion/direct      -0.23 -0.14 0/8 50.0% 25.0% 3.1%
+south/completion/AB          -0.13 -0.16 0/8 50.0% 37.5% 0.0%
+south/completion/BA          +0.15 +0.16 8/8 50.0% 62.5% 0.0%
+south/completion/colors      -0.10 -0.04 3/8 50.0% 50.0% 0.0%
+south/completion/reverse     +0.07 -0.01 1/8 50.0% 56.2% 0.0%
+compass/chat/direct          +0.05 -0.07 16/32 50.0% 48.4% 2.3%
+compass/chat/AB              -0.08 -0.09 16/32 50.0% 51.6% 0.0%
+compass/chat/BA              +0.03 +0.04 18/32 50.0% 45.3% 0.0%
+compass/chat/colors          +0.00 -0.03 17/32 50.0% 46.9% 0.0%
+compass/chat/reverse         -0.15 -0.05 14/32 50.0% 50.0% 0.0%
+compass/two/direct           +0.02 +0.03 18/32 50.0% 50.0% 0.0%
+compass/two/AB               +0.00 -0.00 17/32 50.0% 50.0% 0.0%
+compass/two/BA               -0.01 +0.01 18/32 50.0% 53.1% 0.0%
+compass/two/colors           -0.01 -0.01 15/32 45.3% 50.0% 0.0%
+compass/two/reverse          +0.02 +0.03 18/32 48.4% 50.0% 0.0%
+compass/completion/direct    -0.02 -0.04 15/32 50.0% 50.0% 31.2%
+compass/completion/AB        +0.02 +0.01 19/32 50.0% 53.1% 0.0%
+compass/completion/BA        -0.02 +0.01 14/32 50.0% 51.6% 0.0%
+compass/completion/colors    -0.00 -0.00 20/32 50.0% 51.6% 0.0%
+compass/completion/reverse   +0.01 +0.01 12/32 50.0% 48.4% 0.0%
