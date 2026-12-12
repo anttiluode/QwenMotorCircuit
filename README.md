@@ -2,7 +2,49 @@
 
 Can frozen Qwen3-1.7B carry a relative turn across changes in the word used to report it? This first study covers P41, P42 and P44–P46. It uses no generated reasoning, images or external movement controller.
 
-## Start here for the second run
+## Round 3 · start here
+
+Use the CUDA PyTorch environment from Round 2. Run in PowerShell from the repository directory.
+
+~~~powershell
+git pull --ff-only
+python3.13 round3.py
+~~~
+
+Upload results_v3/summary.txt and the JSON files for review. Git ignores results directories by default. To stage only these files from PowerShell use the following command and review the staged list.
+
+~~~powershell
+git add -f -- results_v3/*.json results_v3/summary.txt
+git diff --cached --stat
+~~~
+
+The script runs 256 greedy generations of up to 64 new tokens, then replays prefixes on the same frozen model. It saves each finished construction and replay arm. Repeating the command with the same configuration reuses those files. For reduced memory use python3.13 round3.py --batch 4 --out results_v3_small. Use a fresh folder after code changes. A full grid for every construction is available with --all --out results_v3_all.
+
+### P49 · when does a direction become readable?
+
+The copy task repeats Round 2's left-first side/chat/direct prompts. Other constructions use the second eight nouns and invite a brief explanation. Check behavior.json and inspect the actual replies in each task file. Parsing accepts a final direction line or standalone answer, tolerates basic Markdown and counts ambiguous replies as incorrect. Capped and unparsed responses can hide correct reasoning. Check them before concluding that a task failed.
+
+The grid always includes copy, clock, rotation and the action factorial. Clock and rotation are diagnostics for the previous sign reversal even if behavior is weak. Other constructions enter at 75% strict accuracy and at least half the pairs both correct. This exploratory selection uses the same responses as the analysis.
+
+* Natural replay ends before the first explicit left/right word. Other contextual clues can remain. Only complete pairs or quartets contribute. Later offsets may have few survivors. Compare each offset with the same pairs at zero. Sign transitions are in the JSON.
+* Scaffold and neutral text are forced **inside the assistant turn**. Both compare identical tokens within each pair at offsets 0, 1, 2, 4, 8, 12 and 16. The last offset need not end a sentence. A token shift here is a readout, not a parsed answer.
+* A fixed axis at each block comes from the eight Round 2 explicit statement pairs at the final period. Reported cosines compare the right-minus-left state with this lexical axis. The grid uses zero-based block outputs before final normalization. Summary columns show 14, 22 and 27. JSON retains every block. Copy shares reference nouns. A sign change alone does not demonstrate a motor command.
+
+### P51 · which side should the body step toward?
+
+Each object appears on both sides under both goals. A small sideways step toward an object on the left goes left. Moving away goes right. The model receives both position and goal. It does not choose the goal itself.
+
+Fit separate position, goal and action axes on eight objects using approach/avoid. Test on eight different objects with closer/farther wording, changed question order and different position phrasing. The signed action interaction is (right approach + left avoid − left approach − right avoid)/4. A pure position effect cancels. Positive approach shift and negative avoid shift together are stronger evidence than a positive interaction alone.
+
+Read action_*.json for transfer of each contrast, held-out single-state accuracy, complete four-choice successes and alignment with the lexical axis. Accuracy uses a training-only center. Natural arms can lose complete quartets before the first offset. Forced arms retain them. Compare against generated behavior and check all four cells. This is a decoding study. No causal patching, lens rank audit or autonomous gallery control is included in this round.
+
+### P54 · standalone exact compass
+
+Run python3.13 compass.py for a four-turn landmark demonstration. Compass.observe stores a body-relative right/forward observation in world coordinates. Call advance with the actual executed clockwise turn in radians and signed travel after turning. Use read to recover the current bearing, distance and quadrant. The coordinate convention matches Experiment5. Perfect odometry is assumed. The reference does not supply answers to Qwen.
+
+Run python3.13 -m unittest -v for offline checks. The integration test uses a tiny random Qwen3 and fixture answers. No pretrained conclusions follow from those tests.
+
+## Round 2
 
 Use the same CUDA PyTorch environment as the first run. From the repository directory in PowerShell, run
 
