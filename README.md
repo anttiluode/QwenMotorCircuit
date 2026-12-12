@@ -2,6 +2,38 @@
 
 Can frozen Qwen3-1.7B carry a relative turn across changes in the word used to report it? This first study covers P41, P42 and P44–P46. It uses no generated reasoning, images or external movement controller.
 
+## Start here for the second run
+
+Use the same CUDA PyTorch environment as the first run. From the repository directory in PowerShell, run
+
+~~~powershell
+git pull --ff-only
+python3.13 diagnostics.py --lens cached
+~~~
+
+Both tracks share one model load. Geometry runs first, regardless of behavioral accuracy. The command uses the optional local Experiment6 lens cache when available. Omit --lens to skip it or pass the path to Qwen3-1.7B.pack.pt. No pack download is required. The model weights must still be available. For a smaller batch or a repeat use a fresh folder, for example python3.13 diagnostics.py --batch 4 --out results_retry.
+
+Start with results_v2/summary.txt. The original results/ and run.py protocol are preserved. No new head patching runs automatically.
+
+### Track A · Does answer formatting hide sensitivity?
+
+The original literal BA logits moved toward the correct direction in 8/8 pairs (mean +8.203125), although the forced choice was always A. Capitalization remains a hypothesis until the top tokens are inspected.
+
+* 5,280 binary prompts cover eight constructions, five codebooks, two rule orders and three formats. Chat uses the original wording for literal, clock and compass. Two-shot chat balances example order over objects while holding it fixed within each pair. Completion uses plain text with no assistant wrapper.
+* behavior.jsonl logs each prompt, exact candidate logits, variant margin and top ten token IDs, decoded strings and logits. tokens.json lists exact single-token variants, including capitalization and leading spaces. A/B stay uppercase. samples.json contains two short greedy chat replies per construction.
+* behavior.json separates original spellings and log-summed variant scores by rule order. The balanced result averages variant margins across orders. Native accuracy counts a top token in the correct variant set. Raw accuracy requires a positive correct-minus-other margin. Ties fail. Centering subtracts the mean midpoint of all other pairs in that condition. This exploratory calibration uses the evaluation distribution and cannot establish standalone accuracy. The paired shift is right-minus-left answer margin on the right scene minus that margin on the left scene. It cancels constant bias.
+* North and south overlap with compass examples. Templates, objects and mappings recur. Do not pool these as independent replications.
+
+### Track B · Does a left/right axis survive new wording?
+
+We fit the mean right-minus-left difference on eight explicit object pairs, separately at every post-block residual and every query-head output before o_proj. All readouts use the same standalone final period with no chat template. Test objects are disjoint. The axis stays fixed across test constructions. explicit and side retain the lexical cue. Clock digits, spelled clock numbers, nautical terms, rotation and the four facings test transfer. The number-only condition checks whether 9 versus 3 alone gives a similar result.
+
+residual.json and heads.json include signed projections in axis units, cosine means and positive counts. axes.pt holds the training differences. Layer and head indices start at zero. NS-both and EW-both count objects with positive projections under both opposite facings. Relative averages the two signed projections. Absolute takes their half-difference. A fixed east/west preference should cancel in the relative average. These checks cover four orientations and cannot by themselves establish general navigation. The optional lens.json repeats the analysis on standardized LilBuddy word scores at the pack's single depth (depth 15 corresponds to block 14). This is a readout-space comparison, not an orthogonal projector.
+
+The summary also lists the eight P37 heads. Head scores measure decodability. Selecting peaks across hundreds of heads requires fresh validation and causal tests. Retain the original both-correct requirement for subsequent behavioral patching.
+
+## Original protocol
+
 ## Run on Windows
 
 Use your existing CUDA PyTorch environment from Experiment6. The first run downloads Qwen/Qwen3-1.7B if it is missing from your Hugging Face cache.

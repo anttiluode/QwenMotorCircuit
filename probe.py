@@ -169,3 +169,41 @@ def steer(p,cases,vectors,b):
             scores.append(p.run(batch,patches=[(layer,'res',None,changed)])[0])
         result[name] = metrics(torch.cat(scores))
     return result
+
+
+def variants(tok,word):
+    spellings = {word} if len(word)==1 else {word,word.capitalize()}
+    result = {}
+    for spelling in sorted(spellings):
+        for prefix in ('',' '):
+            text = prefix+spelling
+            ids = tok.encode(text,add_special_tokens=False)
+            if len(ids)==1 and tok.decode(ids)==text:
+                result[ids[0]] = text
+    if not result:
+        raise ValueError(f'No exact one-token variant of {word}')
+    return result
+
+
+@torch.inference_mode()
+def observe(p,seqs,geometry=False):
+    """No chat wrapper for geometry. Capture every post-block residual before final norm."""
+    width = max(map(len,seqs))
+    x = torch.tensor([[p.tok.pad_token_id]*(width-len(v))+v for v in seqs],device=p.device)
+    mask = torch.tensor([[0]*(width-len(v))+[1]*len(v) for v in seqs],device=p.device)
+    stash = {}
+    with ExitStack() as stack:
+        if geometry:
+            for i,block in enumerate(p.layers):
+                def head(m,a,i=i):
+                    stash[i,'head'] = a[0][:,-1].clone()
+                def res(m,a,y,i=i):
+                    stash[i,'res'] = y[:,-1].clone()
+                stack.callback(block.self_attn.o_proj.register_forward_pre_hook(head).remove)
+                stack.callback(block.register_forward_hook(res).remove)
+        z = p.model.model(input_ids=x,attention_mask=mask,
+                          position_ids=(mask.cumsum(-1)-1).clamp_min(0),use_cache=False)
+        if geometry:
+            return {k:torch.stack([stash[i,k] for i in range(len(p.layers))],1).float().cpu()
+                    for k in ('head','res')}
+        return p.model.lm_head(z.last_hidden_state[:,-1]).float()

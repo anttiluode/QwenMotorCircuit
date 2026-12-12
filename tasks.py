@@ -54,3 +54,65 @@ def binary(kind, test=False):
                 s = scene(kind,f,t,obj,test)
                 q = f'{s} Which way must I turn to face the {obj}? {rule} One word only.'
                 yield Case(q,labels,side,f'{kind}-{int(test)}-{i}',code)
+
+
+CODES = {'direct':('left','right'), 'AB':('A','B'), 'BA':('B','A'),
+         'colors':('blue','yellow'), 'reverse':('yellow','blue')}
+FORMS = ('literal','side','clock','port','rotation','north','south','compass')
+
+
+def statement(form,obj,side,f):
+    direction = ('left','right')[side]
+    turn = (6,2)[side]
+    if form == 'side':
+        return f'The {obj} is on my {direction} side.'
+    if form == 'port':
+        return f'I face the bow. The {obj} is on the {("port","starboard")[side]} side.'
+    if form == 'rotation':
+        return f'To face the {obj}, I turn 90 degrees {("counterclockwise","clockwise")[side]}.'
+    if form in ('north','south'):
+        f = 0 if form=='north' else 4
+        form = 'compass'
+    return scene(form,f,turn,obj,False)
+
+
+def diagnostic_cases(form,code,order,style):
+    labels = CODES[code]
+    sides = ('left','right')
+    if code=='direct':
+        rule = 'Answer '+' or '.join(sides[::order])+'.'
+    else:
+        rule = ' '.join(f'For {sides[k]} answer {labels[k]}.' for k in range(2)[::order])
+    for i in range(32 if form=='compass' else 8):
+        f = i%8
+        obj = OBJECTS[(f+i//8)%8]
+        for side in range(2):
+            s = statement(form,obj,side,f)
+            q = f'{s} Which way must I turn to face the {obj}? {rule} One word only.'
+            if style=='two':
+                examples = [f'The {noun} is to my {sides[k]}. Turn: {labels[k]}.'
+                            for k,noun in enumerate(('kite','drum'))]
+                q = rule+'\n'+'\n'.join(examples[::(1 if i%2==0 else -1)])+f'\n{s} Turn:'
+            if style=='completion':
+                q = f'{rule}\n{s} To face it, I turn' if code=='direct' else f'{rule}\n{s} My turn code is'
+            yield Case(q,labels,side,str(i),code)
+
+
+def declarations():
+    for form in ('fit','explicit','side','clock','clock_words','port','rotation',
+                 'north','south','east','west','number'):
+        for i,obj in enumerate(OBJECTS[:8] if form=='fit' else OBJECTS[8:]):
+            for side in range(2):
+                if form in ('fit','explicit'):
+                    s = f"The {obj} is on my {('left','right')[side]}."
+                elif form=='clock':
+                    s = f"The {obj} is at {('9','3')[side]} o'clock."
+                elif form=='clock_words':
+                    s = f"The {obj} is at {('nine','three')[side]} o'clock."
+                elif form=='number':
+                    s = f"The {obj} has the number {(9,3)[side]}."
+                elif form in COMPASS:
+                    s = scene('compass',COMPASS.index(form),(6,2)[side],obj,False)
+                else:
+                    s = statement(form,obj,side,i)
+                yield form,obj,side,s
