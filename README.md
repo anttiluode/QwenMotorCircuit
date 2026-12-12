@@ -2,6 +2,33 @@
 
 Can frozen Qwen3-1.7B carry a relative turn across changes in the word used to report it? This first study covers P41, P42 and P44–P46. It uses no generated reasoning, images or external movement controller.
 
+## Round 4 · does a late block overturn a correct turn?
+
+From the repository in your existing Round 3 environment run
+
+~~~powershell
+git pull --ff-only
+python3.13 round4.py
+~~~
+
+The script uses the model revision recorded in results_v3/config.json and replays saved text without generating new answers. To reduce memory or repeat a completed run use a fresh directory, for example python3.13 round4.py --batch 2 --out results_v4_small. Send results_v4/summary.txt and curves.json first. trials.json contains the individual traces. The results directories are gitignored. To stage the new outputs explicitly use the following command and review the staged list.
+
+~~~powershell
+git add -f -- results_v4/*.json results_v4/summary.txt
+git diff --cached --stat
+~~~
+
+### Reading the curves
+
+At the position predicting the direction, each zero-based decoder block passes through Qwen's final RMSNorm exactly once and then its own vocabulary head. The last readout is checked against the native forward pass. The primary margin is logsumexp(left variants) minus logsumexp(right variants), including case and leading spaces. Positive means left. trials.json also stores individual logits in tokens.json order (left group then right), and the actual top vocabulary token at each depth.
+
+* **side** replays the eight mirrored pairs immediately before their first left/right word. Each pair has identical assistant prefix IDs. **copy** replays the original one-word control on different objects. Score the saved first mention even if the Round 3 final-line parser abstained.
+* **Crossed controls** hold the 16 side scenes fixed. Compare short vs explanation instructions with either an empty assistant turn or the exact saved explanation prefix. explainPrefix duplicates side as a consistency check. Empty-prefix logits may favor unrelated tokens. Check nativeSide and native_correct before inferring early exit would work.
+* **action_move** scores the first explicit movement recommendation, manually indexed in MOVE against the committed action.json. The script verifies the source checksum. **action_first** separately scores the first directional mention, often the object's position. The original prefix IDs are exact for first mentions. Later boundaries use retokenized reply text up to the selected word, leaving its leading space for the predicted token. These recommendations can follow earlier position words. For the two boat trials at rows 16 and 17 the printed final answer disagrees with the recommendation. Inspect native replay agreement in the summary.
+* **lost** counts correct intermediate preferences that are wrong at the final block. **gained** counts the reverse. Check paired successes and all four action cells. A constant left or right bias can reach 50%. Ties count as incorrect.
+
+A candidate override would show many complete correct side pairs at the same intermediate depth, followed by systematic losses and a functioning copy control. Inspect the full vocabulary and matched controls. A sign change on a raw logit lens can reflect readout misalignment. It does not establish a causal mechanism or an effective early-exit policy. Prompt effects cannot by themselves locate an earlier computation. Block selection on these eight pairs is exploratory. A held-out replication and causal intervention would be needed. This study probes live states across depth, separate from the earlier J-lens dictionary and NOW/LATER interventions.
+
 ## Round 3 · start here
 
 Use the CUDA PyTorch environment from Round 2. Run in PowerShell from the repository directory.
