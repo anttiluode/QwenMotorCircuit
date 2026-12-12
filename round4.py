@@ -63,6 +63,32 @@ def cases(tok,data):
                            mention=None,prefix=tok.decode(prefix),ids=chat(tok,dict(prompt=prompt))+prefix)
 
 
+def verify_readout(check,native,dtype):
+    # Compare float32 views using the actual model precision. Near zero,
+    # relative errors alone are misleading. Always reject nonfinite logits.
+    atol={torch.bfloat16:0.25,torch.float16:0.03125}.get(dtype,1e-4)
+    gap=(check-native).abs().max().item()
+    if not gap<=atol:
+        raise AssertionError(f'Final readout max gap {gap} exceeds {atol} ({dtype}) or is nonfinite')
+    return gap
+
+
+def retryable(out):
+    # Permit the two metadata files left by an interrupted Round 4 scan.
+    if not out.exists():
+        return True
+    files={p.name for p in out.iterdir()}
+    if not files:
+        return True
+    if files not in ({'config.json'}, {'config.json','tokens.json'}):
+        return False
+    try:
+        cfg=json.loads((out/'config.json').read_text(encoding='utf8'))
+        return isinstance(cfg,dict) and {'model','revision','batch','dtype','transformers','torch','device'}==set(cfg)
+    except (OSError,ValueError):
+        return False
+
+
 @torch.inference_mode()
 def lens(p,seqs,aliases,chunk=32):
     x,mask=pad(p,seqs)
@@ -78,8 +104,10 @@ def lens(p,seqs,aliases,chunk=32):
     states=torch.stack(states,1)
     norm=p.model.model.norm
     head=p.model.lm_head
-    check=head(norm(states[:,-1])).float()
-    torch.testing.assert_close(check,native,rtol=0,atol=0)
+    check=head(norm(states[:,-1:,:].contiguous()))[:,0].float()
+    gap=verify_readout(check,native,states.dtype)
+    if gap:
+        print(f'Final readout max gap {gap:g} ({states.dtype}), using native final scores')
     collected=[]
     winners=[]
     for part in states.flatten(0,1).split(chunk):
@@ -168,7 +196,7 @@ def main():
     parser.add_argument('--batch',type=int,default=8)
     parser.add_argument('--out',type=Path,default=Path('results_v4'))
     args=parser.parse_args()
-    if args.batch<1 or (args.out.exists() and any(args.out.iterdir())):
+    if args.batch<1 or not retryable(args.out):
         parser.error('Choose a positive batch size and a fresh output folder')
     src=Path(__file__).resolve().parent/'results_v3'
     data=load_data(src)

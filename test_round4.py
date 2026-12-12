@@ -9,6 +9,29 @@ from round4 import load_data, MOVE, DIRECTION, lens, run, Probe, variants
 
 
 class Round4(unittest.TestCase):
+    def test_precision(self):
+        from round4 import verify_readout
+        native=torch.tensor([16.,0.,32.])
+        diff=torch.tensor([.125,.0001,0.])
+        self.assertEqual(verify_readout(native+diff,native,torch.bfloat16),.125)
+        for error in (.5,float('nan'),float('inf')):
+            with self.assertRaises(AssertionError):
+                verify_readout(native+error,native,torch.bfloat16)
+        with self.assertRaises(AssertionError):
+            verify_readout(native+diff,native,torch.float32)
+
+    def test_retry(self):
+        from round4 import retryable
+        with TemporaryDirectory() as d:
+            out=Path(d)
+            self.assertTrue(retryable(out))
+            (out/'config.json').write_text(json.dumps(dict.fromkeys(
+                'model revision batch dtype transformers torch device'.split())))
+            (out/'tokens.json').write_text('{}')
+            self.assertTrue(retryable(out))
+            (out/'trials.json').write_text('[]')
+            self.assertFalse(retryable(out))
+
     def test_annotations(self):
         data=load_data(Path(__file__).parent/'results_v3')
         self.assertEqual(len(MOVE),len(data['action']))
