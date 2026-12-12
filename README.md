@@ -2,6 +2,35 @@
 
 Can frozen Qwen3-1.7B carry a relative turn across changes in the word used to report it? This first study covers P41, P42 and P44–P46. It uses no generated reasoning, images or external movement controller.
 
+## Round 5 · what makes a turn reverse?
+
+Use the Round 4 CUDA environment from this repository. No new generations are needed.
+
+~~~powershell
+git pull --ff-only
+python3.13 round5.py
+~~~
+
+For less GPU memory use python3.13 round5.py --batch 2 --out results_v5_small. Use a fresh directory on retry. Outputs are saved in stages, including the head scan after each block. This run performs many forward passes. It uses eager attention to expose attention weights. Compare baseline.json with Round 4 before interpreting interventions because attention implementation and padding can affect borderline cases. The experiment is frozen and uses the model revision from Round 3.
+
+Start with results_v5/summary.txt and attribution.txt. The JSON files preserve per-trial values. The large dla files can take a while to upload. To stage the run explicitly, review the staged list before committing.
+
+~~~powershell
+git add -f -- results_v5/*.json results_v5/*.txt
+git diff --cached --stat
+~~~
+
+### What each comparison measures
+
+* **P55.** Cross grammatical subject, face/look at, bare turn/to the/toward the, and Markdown on/off where applicable. These are forced assistant prefixes. The underlying question stays fixed, so the verb contrast concerns the prefix only. Select the largest one-factor margin difference with equal token lengths on every discovery scene, preferring opposite signs. The first element of choice indicates whether a sign change was available. Replicate on eight fresh nouns. Separate controls vary camera/robot orientation and subject, goal vs Since/If clauses, and three gate colors. Only the spatial relation manipulates physical orientation. A pronoun effect alone cannot establish perspective taking. Read p55.json for the full sweep.
+* **P56.** Measure individual token writes at all 28 blocks for the six saved conditions. For each example divide every residual write by the same final RMS denominator and apply the final norm weights and unembedding rows. fixed is the resulting cumulative logit at each depth. Scale, attention, MLP, input, BF16 addition residuals and native logits are stored separately. Inspect max_final_error, max_head_sum_error and max_addition_error. The head calculation projects each slice through its own output weights. source_heads isolates the first scene-direction token's attention-weighted value contribution after grouped-query expansion. source_attention stores its actual attention probability. Token IDs are ordered as in results_v4/tokens.json for the original tokenizer. Means use the space-prefixed lowercase pair. Copy refers to the object's side, even on avoidance. The behavioral margin instead sums variant probabilities in log space. Individual writes cannot be added to reproduce that nonlinear margin. A negative source write on the copied token supports a suppression hypothesis. Compare changes on the alternative, interventions, and the color control.
+* **P57–58.** Zero the final-position attention output, MLP output or both at each block 15–23. heads.json ranks individual query heads by how much removing one improves side margin (sort by gain descending). matched.json patches the better discovery condition into the weaker one on fresh objects at the last token, testing each head, attention output, MLP and whole residual separately. Check replication before interpreting rescue. Scores on the original scenes are exploratory.
+* **P59.** Select four heads in blocks 15–19 using the discovery ablations. Sum the mean projected head differences between the mirrored and short prefixes, balanced over both physical sides. Inject that fixed vector or its negative after blocks 15, 17 or 19, one at a time. Compare within-instruction contrasts, same-layer alternative heads and random directions of matched norm. Test the original copy nouns, disjoint from the discovery nouns, and the three colors. Look for both left-to-right and right-to-left changes in individual trials. A constant bias can fool accuracy. projection.json separately removes the exact space-prefixed opposite unembedding component at blocks 15–19, with per-state magnitude-matched random perturbations. That direction is only a proxy for the feature.
+* **P60.** selectivity.json retests the highest-ranked four head and two MLP removals on copy, mirror, movement and fresh controls. Cells are left approach, left avoid, right approach, right avoid. Check the five earlier flip rows 8, 12, 16, 20 and 24 in the movement margins. Compare successful avoidance with any approach improvement. General damage to avoidance would warrant more negation controls before attributing a general operator.
+* **Goal feedback.** backpatch.json uses the 64 action prompts with the identical assistant prefix “I should step”. Substitute the norm-matched block 22 residual after block 4, 6 or 8. Compare same prompt, reversed goal and random state. A second intervention adds a goal contrast estimated on the other half of the objects, at 10% of the destination norm, with reversed and random controls. The goal contrast uses the assigned task label. Whole-state feedback can carry other information. A null result applies only to these interventions.
+
+These are adaptations of [Copy Suppression](https://aclanthology.org/2024.blackboxnlp-1.22/), [Function Vectors](https://arxiv.org/abs/2310.15213) and [Hopping Too Late](https://aclanthology.org/2024.emnlp-main.781/). They are exploratory tests on a different model and task. Run python3.13 -m unittest -v for CPU tests using tiny random weights and synthetic tokens.
+
 ## Round 4 · does a late block overturn a correct turn?
 
 From the repository in your existing Round 3 environment run
